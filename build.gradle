@@ -3,40 +3,67 @@ plugins {
 	id 'maven-publish'
 }
 
-repositories {
-	// Add repositories to retrieve artifacts from in here.
-	// You should only use this when depending on other mods because
-	// Loom adds the essential maven repositories to download Minecraft and libraries from automatically.
-	// See https://docs.gradle.org/current/userguide/declaring_repositories.html
-	// for more information about repositories.
-}
-
 loom {
-	splitEnvironmentSourceSets()
-
 	mods {
-		"modid" {
+		"survivalmarket" {
 			sourceSet sourceSets.main
-			sourceSet sourceSets.client
+		}
+	}
+	runs {
+		gameTest {
+			server()
+			name "Survival Market Game Test"
+			runDir "run-game-test"
+			vmArg "-Dfabric-api.gametest"
+			vmArg "-Dfabric-api.gametest.report-file=reports/gametest-report.xml"
+		}
+		clientTest {
+			client()
+			name "Survival Market Client Test"
+			runDir "run-client-test"
+			programArgs "--quickPlaySingleplayer", "market-client-test",
+				"--width", "1280", "--height", "720"
 		}
 	}
 }
 
+sourceSets {
+	integrationTest {
+		java.srcDir "src/integrationTest/java"
+		resources.srcDir "src/integrationTest/resources"
+		compileClasspath += sourceSets.main.output + configurations.testCompileClasspath
+		runtimeClasspath += output + compileClasspath + sourceSets.main.output + configurations.testRuntimeClasspath
+	}
+}
+
+tasks.named("processIntegrationTestResources") {
+	exclude "fabric.mod.json"
+}
+
+tasks.register("integrationTestJar", Jar) {
+	from sourceSets.integrationTest.output
+	from("src/integrationTest/resources/fabric.mod.json")
+	archiveBaseName = "survival-market-integration-probe"
+	archiveVersion = "1.0.0"
+	destinationDirectory = layout.buildDirectory.dir("integration-test")
+}
+
 dependencies {
-	// To change the versions see the gradle.properties file
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
-
-	// Fabric API. This is technically optional, but you probably want it anyway.
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	testImplementation platform("org.junit:junit-bom:5.13.4")
+	testImplementation "org.junit.jupiter:junit-jupiter"
+	testRuntimeOnly "org.junit.platform:junit-platform-launcher"
 }
 
 processResources {
-	def version = project.version
-	inputs.property "version", version
+	def modVersion = project.version
+	inputs.property "version", modVersion
 
 	filesMatching("fabric.mod.json") {
-		expand "version": version
+		expand "version": modVersion
 	}
 }
 
@@ -44,38 +71,26 @@ tasks.withType(JavaCompile).configureEach {
 	it.options.release = 25
 }
 
-java {
-	// Loom will automatically attach sourcesJar to a RemapSourcesJar task and to the "build" task
-	// if it is present.
-	// If you remove this line, sources will not be generated.
-	withSourcesJar()
+test {
+	useJUnitPlatform()
+}
 
+java {
+	withSourcesJar()
 	sourceCompatibility = JavaVersion.VERSION_25
 	targetCompatibility = JavaVersion.VERSION_25
 }
 
 jar {
-	def projectName = project.name
-	inputs.property "projectName", projectName
-
 	from("LICENSE") {
-		rename { "${it}_$projectName"}
+		rename { "${it}_survival-market" }
 	}
 }
 
-// configure the maven publication
 publishing {
 	publications {
 		create("mavenJava", MavenPublication) {
 			from components.java
 		}
-	}
-
-	// See https://docs.gradle.org/current/userguide/publishing_maven.html for information on how to set up publishing.
-	repositories {
-		// Add repositories to publish to here.
-		// Notice: This block does NOT have the same function as the block in the top level.
-		// The repositories here will be used for publishing your artifact, not for
-		// retrieving dependencies.
 	}
 }

@@ -31,6 +31,20 @@ bin/
 # fabric
 
 run/
+run-*/
+logs/
+backups/
+*.log
+
+# local-only test harnesses and save utilities
+client_test.py
+game_test_server.py
+smoke_test_server.py
+nbt_tool.py
+adjust_v0110_stock.py
+adjust_v0111_restock.py
+generate_stage1_assets.py
+__pycache__/
 
 # java
 

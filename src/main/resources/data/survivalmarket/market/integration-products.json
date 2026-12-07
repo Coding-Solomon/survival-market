@@ -1,0 +1,5118 @@
+{
+  "schemaVersion": 2,
+  "priceValuesAreDraft": false,
+  "timeUnit": "SECONDS",
+  "missingModPolicy": "HIDE",
+  "existingWorldStartEmpty": true,
+  "guiCategories": [
+    {
+      "id": "FARM",
+      "title": "农产品",
+      "order": 10,
+      "requiredMod": null
+    },
+    {
+      "id": "COOKED",
+      "title": "熟食",
+      "order": 20,
+      "requiredMod": "farmersdelight"
+    },
+    {
+      "id": "MEALS",
+      "title": "料理",
+      "order": 30,
+      "requiredMod": "farmersdelight"
+    },
+    {
+      "id": "DESSERT_DRINK",
+      "title": "甜点饮品",
+      "order": 40,
+      "requiredMod": "farmersdelight"
+    },
+    {
+      "id": "BOSS_BUYBACK",
+      "title": "首领收购",
+      "order": 50,
+      "requiredMod": "twilightforest"
+    }
+  ],
+  "excludedIntegrations": [
+    "ganysnether",
+    "ganysend"
+  ],
+  "products": [
+    {
+      "productId": "ganyssurface_camellia_seeds",
+      "sourceMod": "ganyssurface",
+      "itemId": "ganyssurface:camellia_seeds",
+      "displayName": "山茶花种子",
+      "stallType": "PASTURE",
+      "productType": "SEED",
+      "guiCategory": "FARM",
+      "guiOrder": 10010,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 12,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "ganyssurface_tea_leaves",
+      "sourceMod": "ganyssurface",
+      "itemId": "ganyssurface:tea_leaves",
+      "displayName": "茶叶",
+      "stallType": "PASTURE",
+      "productType": "CROP",
+      "guiCategory": "FARM",
+      "guiOrder": 10020,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "ganyssurface_pine_cone",
+      "sourceMod": "ganyssurface",
+      "itemId": "ganyssurface:pine_cone",
+      "displayName": "松果",
+      "stallType": "PASTURE",
+      "productType": "SEED",
+      "guiCategory": "FARM",
+      "guiOrder": 10030,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 12,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "ganyssurface_pine_nuts",
+      "sourceMod": "ganyssurface",
+      "itemId": "ganyssurface:pine_nuts",
+      "displayName": "松仁",
+      "stallType": "PASTURE",
+      "productType": "CROP",
+      "guiCategory": "FARM",
+      "guiOrder": 10040,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 12,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_cabbage",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:cabbage",
+      "displayName": "卷心菜",
+      "stallType": "PASTURE",
+      "productType": "CROP",
+      "guiCategory": "FARM",
+      "guiOrder": 10050,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_cabbage_seeds",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:cabbage_seeds",
+      "displayName": "卷心菜种子",
+      "stallType": "PASTURE",
+      "productType": "SEED",
+      "guiCategory": "FARM",
+      "guiOrder": 10060,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 12,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_onion",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:onion",
+      "displayName": "洋葱",
+      "stallType": "PASTURE",
+      "productType": "CROP",
+      "guiCategory": "FARM",
+      "guiOrder": 10070,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_tomato",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:tomato",
+      "displayName": "番茄",
+      "stallType": "PASTURE",
+      "productType": "CROP",
+      "guiCategory": "FARM",
+      "guiOrder": 10080,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_tomato_seeds",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:tomato_seeds",
+      "displayName": "番茄种子",
+      "stallType": "PASTURE",
+      "productType": "SEED",
+      "guiCategory": "FARM",
+      "guiOrder": 10090,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 12,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_rice",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:rice",
+      "displayName": "稻米",
+      "stallType": "PASTURE",
+      "productType": "SEED",
+      "guiCategory": "FARM",
+      "guiOrder": 10100,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 12,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_rice_panicle",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:rice_panicle",
+      "displayName": "稻米穗",
+      "stallType": "PASTURE",
+      "productType": "CROP",
+      "guiCategory": "FARM",
+      "guiOrder": 10110,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_straw",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:straw",
+      "displayName": "草秆",
+      "stallType": "PASTURE",
+      "productType": "CROP",
+      "guiCategory": "FARM",
+      "guiOrder": 10120,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_diamond_knife",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:diamond_knife",
+      "displayName": "钻石刀",
+      "stallType": "DIAMOND_CRAFTER",
+      "productType": "DIAMOND_TOOL",
+      "guiCategory": "GENERAL",
+      "guiOrder": 10,
+      "requiredAdvancement": null,
+      "initialStock": 1,
+      "minimumStock": 0,
+      "maximumStock": 3,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 2,
+          "maximumStock": 3,
+          "price": 18
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 1,
+          "price": 25
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 1200,
+        "amount": 1
+      }
+    },
+    {
+      "productId": "minecraft_oak_log",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:oak_log",
+      "displayName": "橡木原木",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "GENERAL",
+      "guiOrder": 10,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "amount": 64,
+        "maximumInterval": 12
+      }
+    },
+    {
+      "productId": "minecraft_spruce_log",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:spruce_log",
+      "displayName": "云杉原木",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "GENERAL",
+      "guiOrder": 20,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "amount": 64,
+        "maximumInterval": 12
+      }
+    },
+    {
+      "productId": "minecraft_birch_log",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:birch_log",
+      "displayName": "白桦原木",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "GENERAL",
+      "guiOrder": 30,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "amount": 64,
+        "maximumInterval": 12
+      }
+    },
+    {
+      "productId": "minecraft_jungle_log",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:jungle_log",
+      "displayName": "丛林原木",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "GENERAL",
+      "guiOrder": 40,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "amount": 64,
+        "maximumInterval": 12
+      }
+    },
+    {
+      "productId": "minecraft_acacia_log",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:acacia_log",
+      "displayName": "金合欢原木",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "GENERAL",
+      "guiOrder": 50,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "amount": 64,
+        "maximumInterval": 12
+      }
+    },
+    {
+      "productId": "minecraft_dark_oak_log",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:dark_oak_log",
+      "displayName": "深色橡木原木",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "GENERAL",
+      "guiOrder": 60,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "amount": 64,
+        "maximumInterval": 12
+      }
+    },
+    {
+      "productId": "minecraft_oak_sapling",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:oak_sapling",
+      "displayName": "橡树树苗",
+      "stallType": "LOGGER",
+      "productType": "SEED",
+      "guiCategory": "GENERAL",
+      "guiOrder": 70,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "amount": 64,
+        "maximumInterval": 12
+      }
+    },
+    {
+      "productId": "minecraft_spruce_sapling",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:spruce_sapling",
+      "displayName": "云杉树苗",
+      "stallType": "LOGGER",
+      "productType": "SEED",
+      "guiCategory": "GENERAL",
+      "guiOrder": 80,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "amount": 64,
+        "maximumInterval": 12
+      }
+    },
+    {
+      "productId": "minecraft_coal",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:coal",
+      "displayName": "煤炭",
+      "stallType": "MINER",
+      "productType": "CAVE_MATERIAL",
+      "guiCategory": "GENERAL",
+      "guiOrder": 10,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 12,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "minecraft_raw_iron",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:raw_iron",
+      "displayName": "粗铁",
+      "stallType": "MINER",
+      "productType": "CAVE_MATERIAL",
+      "guiCategory": "GENERAL",
+      "guiOrder": 20,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 12,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "minecraft_raw_copper",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:raw_copper",
+      "displayName": "粗铜",
+      "stallType": "MINER",
+      "productType": "CAVE_MATERIAL",
+      "guiCategory": "GENERAL",
+      "guiOrder": 30,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 12,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "minecraft_raw_gold",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:raw_gold",
+      "displayName": "粗金",
+      "stallType": "MINER",
+      "productType": "CAVE_MATERIAL",
+      "guiCategory": "GENERAL",
+      "guiOrder": 40,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 12,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "minecraft_redstone",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:redstone",
+      "displayName": "红石粉",
+      "stallType": "MINER",
+      "productType": "CAVE_MATERIAL",
+      "guiCategory": "GENERAL",
+      "guiOrder": 50,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 12,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "minecraft_lapis_lazuli",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:lapis_lazuli",
+      "displayName": "青金石",
+      "stallType": "MINER",
+      "productType": "CAVE_MATERIAL",
+      "guiCategory": "GENERAL",
+      "guiOrder": 60,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 12,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "minecraft_iron_ingot",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:iron_ingot",
+      "displayName": "铁锭",
+      "stallType": "MINER",
+      "productType": "RARE_MATERIAL",
+      "guiCategory": "GENERAL",
+      "guiOrder": 70,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 48,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 40,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 26,
+          "maximumStock": 48,
+          "price": 8
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 25,
+          "price": 14
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 26,
+          "maximumStock": 39,
+          "price": 4
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 25,
+          "price": 7
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "minecraft_copper_ingot",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:copper_ingot",
+      "displayName": "铜锭",
+      "stallType": "MINER",
+      "productType": "RARE_MATERIAL",
+      "guiCategory": "GENERAL",
+      "guiOrder": 80,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 48,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 40,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 26,
+          "maximumStock": 48,
+          "price": 8
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 25,
+          "price": 14
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 26,
+          "maximumStock": 39,
+          "price": 4
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 25,
+          "price": 7
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "minecraft_cobblestone",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:cobblestone",
+      "displayName": "圆石",
+      "stallType": "QUARRY",
+      "productType": "NATURAL_BLOCK",
+      "guiCategory": "GENERAL",
+      "guiOrder": 10,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "minecraft_stone",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:stone",
+      "displayName": "石头",
+      "stallType": "QUARRY",
+      "productType": "NATURAL_BLOCK",
+      "guiCategory": "GENERAL",
+      "guiOrder": 20,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "minecraft_granite",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:granite",
+      "displayName": "花岗岩",
+      "stallType": "QUARRY",
+      "productType": "NATURAL_BLOCK",
+      "guiCategory": "GENERAL",
+      "guiOrder": 30,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "minecraft_diorite",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:diorite",
+      "displayName": "闪长岩",
+      "stallType": "QUARRY",
+      "productType": "NATURAL_BLOCK",
+      "guiCategory": "GENERAL",
+      "guiOrder": 40,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "minecraft_andesite",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:andesite",
+      "displayName": "安山岩",
+      "stallType": "QUARRY",
+      "productType": "NATURAL_BLOCK",
+      "guiCategory": "GENERAL",
+      "guiOrder": 50,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "minecraft_sand",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:sand",
+      "displayName": "沙子",
+      "stallType": "QUARRY",
+      "productType": "NATURAL_BLOCK",
+      "guiCategory": "GENERAL",
+      "guiOrder": 60,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "minecraft_gravel",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:gravel",
+      "displayName": "沙砾",
+      "stallType": "QUARRY",
+      "productType": "NATURAL_BLOCK",
+      "guiCategory": "GENERAL",
+      "guiOrder": 70,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "minecraft_clay_ball",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:clay_ball",
+      "displayName": "黏土球",
+      "stallType": "QUARRY",
+      "productType": "NATURAL_BLOCK",
+      "guiCategory": "GENERAL",
+      "guiOrder": 80,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "minecraft_diamond_sword",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:diamond_sword",
+      "displayName": "钻石剑",
+      "stallType": "DIAMOND_CRAFTER",
+      "productType": "DIAMOND_WEAPON",
+      "guiCategory": "GENERAL",
+      "guiOrder": 20,
+      "requiredAdvancement": null,
+      "initialStock": 1,
+      "minimumStock": 0,
+      "maximumStock": 3,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 2,
+          "maximumStock": 3,
+          "price": 12
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 1,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 1200,
+        "amount": 1
+      }
+    },
+    {
+      "productId": "minecraft_diamond_pickaxe",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:diamond_pickaxe",
+      "displayName": "钻石镐",
+      "stallType": "DIAMOND_CRAFTER",
+      "productType": "DIAMOND_TOOL",
+      "guiCategory": "GENERAL",
+      "guiOrder": 30,
+      "requiredAdvancement": null,
+      "initialStock": 1,
+      "minimumStock": 0,
+      "maximumStock": 3,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 2,
+          "maximumStock": 3,
+          "price": 12
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 1,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 1200,
+        "amount": 1
+      }
+    },
+    {
+      "productId": "minecraft_diamond_axe",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:diamond_axe",
+      "displayName": "钻石斧",
+      "stallType": "DIAMOND_CRAFTER",
+      "productType": "DIAMOND_TOOL",
+      "guiCategory": "GENERAL",
+      "guiOrder": 40,
+      "requiredAdvancement": null,
+      "initialStock": 1,
+      "minimumStock": 0,
+      "maximumStock": 3,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 2,
+          "maximumStock": 3,
+          "price": 12
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 1,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 1200,
+        "amount": 1
+      }
+    },
+    {
+      "productId": "minecraft_diamond_shovel",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:diamond_shovel",
+      "displayName": "钻石锹",
+      "stallType": "DIAMOND_CRAFTER",
+      "productType": "DIAMOND_TOOL",
+      "guiCategory": "GENERAL",
+      "guiOrder": 50,
+      "requiredAdvancement": null,
+      "initialStock": 1,
+      "minimumStock": 0,
+      "maximumStock": 3,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 2,
+          "maximumStock": 3,
+          "price": 12
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 1,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 1200,
+        "amount": 1
+      }
+    },
+    {
+      "productId": "farmersdelight_cooked_bacon",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:cooked_bacon",
+      "displayName": "熟培根",
+      "stallType": "PASTURE",
+      "productType": "COOKED_FOOD",
+      "guiCategory": "COOKED",
+      "guiOrder": 20010,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_cooked_chicken_cuts",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:cooked_chicken_cuts",
+      "displayName": "熟鸡肉丁",
+      "stallType": "PASTURE",
+      "productType": "COOKED_FOOD",
+      "guiCategory": "COOKED",
+      "guiOrder": 20020,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_cooked_cod_slice",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:cooked_cod_slice",
+      "displayName": "熟鳕鱼片",
+      "stallType": "PASTURE",
+      "productType": "COOKED_FOOD",
+      "guiCategory": "COOKED",
+      "guiOrder": 20030,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_cooked_mutton_chops",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:cooked_mutton_chops",
+      "displayName": "熟羊排",
+      "stallType": "PASTURE",
+      "productType": "COOKED_FOOD",
+      "guiCategory": "COOKED",
+      "guiOrder": 20040,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_cooked_rice",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:cooked_rice",
+      "displayName": "米饭",
+      "stallType": "PASTURE",
+      "productType": "COOKED_FOOD",
+      "guiCategory": "COOKED",
+      "guiOrder": 20050,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_cooked_salmon_slice",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:cooked_salmon_slice",
+      "displayName": "熟鲑鱼片",
+      "stallType": "PASTURE",
+      "productType": "COOKED_FOOD",
+      "guiCategory": "COOKED",
+      "guiOrder": 20060,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_fried_egg",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:fried_egg",
+      "displayName": "煎蛋",
+      "stallType": "PASTURE",
+      "productType": "COOKED_FOOD",
+      "guiCategory": "COOKED",
+      "guiOrder": 20070,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_barbecue_stick",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:barbecue_stick",
+      "displayName": "烧烤串",
+      "stallType": "PASTURE",
+      "productType": "COOKED_FOOD",
+      "guiCategory": "COOKED",
+      "guiOrder": 20080,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_beef_patty",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:beef_patty",
+      "displayName": "牛肉饼",
+      "stallType": "PASTURE",
+      "productType": "COOKED_FOOD",
+      "guiCategory": "COOKED",
+      "guiOrder": 20090,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_smoked_ham",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:smoked_ham",
+      "displayName": "烟熏火腿",
+      "stallType": "PASTURE",
+      "productType": "COOKED_FOOD",
+      "guiCategory": "COOKED",
+      "guiOrder": 20100,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_roasted_mutton_chops",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:roasted_mutton_chops",
+      "displayName": "烤羊排",
+      "stallType": "PASTURE",
+      "productType": "COOKED_FOOD",
+      "guiCategory": "COOKED",
+      "guiOrder": 20110,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_bacon_and_eggs",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:bacon_and_eggs",
+      "displayName": "培根蛋",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30010,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_bacon_sandwich",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:bacon_sandwich",
+      "displayName": "培根三明治",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30020,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_baked_cod_stew",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:baked_cod_stew",
+      "displayName": "烘焙鳕鱼炖",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30030,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_beef_stew",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:beef_stew",
+      "displayName": "牛肉炖",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30040,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_cabbage_rolls",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:cabbage_rolls",
+      "displayName": "卷心菜卷",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30050,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_chicken_sandwich",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:chicken_sandwich",
+      "displayName": "鸡肉三明治",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30060,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_chicken_soup",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:chicken_soup",
+      "displayName": "鸡肉汤",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30070,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_cod_roll",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:cod_roll",
+      "displayName": "鳕鱼寿司",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30080,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_dumplings",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:dumplings",
+      "displayName": "饺子",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30090,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_egg_sandwich",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:egg_sandwich",
+      "displayName": "夹蛋三明治",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30100,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_fish_stew",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:fish_stew",
+      "displayName": "鱼肉炖",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30110,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_fried_rice",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:fried_rice",
+      "displayName": "炒饭",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30120,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_fruit_salad",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:fruit_salad",
+      "displayName": "水果沙拉",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30130,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_grilled_salmon",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:grilled_salmon",
+      "displayName": "香烤鲑鱼",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30140,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_hamburger",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:hamburger",
+      "displayName": "汉堡包",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30150,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_kelp_roll",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:kelp_roll",
+      "displayName": "海带寿司卷",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30160,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_kelp_roll_slice",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:kelp_roll_slice",
+      "displayName": "海带寿司",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30170,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_mixed_salad",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:mixed_salad",
+      "displayName": "混合沙拉",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30180,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_mushroom_rice",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:mushroom_rice",
+      "displayName": "蘑菇饭",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30190,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_mutton_wrap",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:mutton_wrap",
+      "displayName": "羊肉卷饼",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30200,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_nether_salad",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:nether_salad",
+      "displayName": "下界沙拉",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30210,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_noodle_soup",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:noodle_soup",
+      "displayName": "面条汤",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30220,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_onion_soup",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:onion_soup",
+      "displayName": "洋葱汤",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30230,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_pasta_with_meatballs",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:pasta_with_meatballs",
+      "displayName": "肉丸意面",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30240,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_pasta_with_mutton_chop",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:pasta_with_mutton_chop",
+      "displayName": "羊排意面",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30250,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_pumpkin_soup",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:pumpkin_soup",
+      "displayName": "南瓜汤",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30260,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_ratatouille",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:ratatouille",
+      "displayName": "蔬菜杂烩",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30270,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_roast_chicken",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:roast_chicken",
+      "displayName": "盘装烤鸡",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30280,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_shepherds_pie",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:shepherds_pie",
+      "displayName": "盘装牧羊人派",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30290,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_squid_ink_pasta",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:squid_ink_pasta",
+      "displayName": "鱿鱼墨面",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30300,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_stuffed_potato",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:stuffed_potato",
+      "displayName": "填馅马铃薯",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30310,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_stuffed_pumpkin",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:stuffed_pumpkin",
+      "displayName": "碗装填馅南瓜",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30320,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_vegetable_noodles",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:vegetable_noodles",
+      "displayName": "蔬菜面",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30330,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_vegetable_soup",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:vegetable_soup",
+      "displayName": "蔬菜汤",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_MEAL",
+      "guiCategory": "MEALS",
+      "guiOrder": 30340,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 17,
+          "maximumStock": 32,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 16,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_apple_pie",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:apple_pie",
+      "displayName": "苹果派",
+      "stallType": "PASTURE",
+      "productType": "DESSERT_OR_FEAST",
+      "guiCategory": "DESSERT_DRINK",
+      "guiOrder": 40010,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 18,
+          "maximumStock": 32,
+          "price": 12
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 17,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_apple_pie_slice",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:apple_pie_slice",
+      "displayName": "苹果派切片",
+      "stallType": "PASTURE",
+      "productType": "DESSERT_OR_FEAST",
+      "guiCategory": "DESSERT_DRINK",
+      "guiOrder": 40020,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 18,
+          "maximumStock": 32,
+          "price": 12
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 17,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_cake_slice",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:cake_slice",
+      "displayName": "蛋糕切片",
+      "stallType": "PASTURE",
+      "productType": "DESSERT_OR_FEAST",
+      "guiCategory": "DESSERT_DRINK",
+      "guiOrder": 40030,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 18,
+          "maximumStock": 32,
+          "price": 12
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 17,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_chocolate_pie",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:chocolate_pie",
+      "displayName": "巧克力派",
+      "stallType": "PASTURE",
+      "productType": "DESSERT_OR_FEAST",
+      "guiCategory": "DESSERT_DRINK",
+      "guiOrder": 40040,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 18,
+          "maximumStock": 32,
+          "price": 12
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 17,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_chocolate_pie_slice",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:chocolate_pie_slice",
+      "displayName": "巧克力派切片",
+      "stallType": "PASTURE",
+      "productType": "DESSERT_OR_FEAST",
+      "guiCategory": "DESSERT_DRINK",
+      "guiOrder": 40050,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 18,
+          "maximumStock": 32,
+          "price": 12
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 17,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_glow_berry_custard",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:glow_berry_custard",
+      "displayName": "发光浆果蛋奶沙司",
+      "stallType": "PASTURE",
+      "productType": "DESSERT_OR_FEAST",
+      "guiCategory": "DESSERT_DRINK",
+      "guiOrder": 40060,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 18,
+          "maximumStock": 32,
+          "price": 12
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 17,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_honey_cookie",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:honey_cookie",
+      "displayName": "蜂蜜曲奇",
+      "stallType": "PASTURE",
+      "productType": "DESSERT_OR_FEAST",
+      "guiCategory": "DESSERT_DRINK",
+      "guiOrder": 40070,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 18,
+          "maximumStock": 32,
+          "price": 12
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 17,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_honey_glazed_ham",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:honey_glazed_ham",
+      "displayName": "盘装蜜汁火腿",
+      "stallType": "PASTURE",
+      "productType": "DESSERT_OR_FEAST",
+      "guiCategory": "DESSERT_DRINK",
+      "guiOrder": 40080,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 18,
+          "maximumStock": 32,
+          "price": 12
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 17,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_melon_popsicle",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:melon_popsicle",
+      "displayName": "西瓜冰棍",
+      "stallType": "PASTURE",
+      "productType": "DESSERT_OR_FEAST",
+      "guiCategory": "DESSERT_DRINK",
+      "guiOrder": 40090,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 18,
+          "maximumStock": 32,
+          "price": 12
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 17,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_pumpkin_pie",
+      "sourceMod": "farmersdelight",
+      "itemId": "minecraft:pumpkin_pie",
+      "displayName": "南瓜派",
+      "stallType": "PASTURE",
+      "productType": "DESSERT_OR_FEAST",
+      "guiCategory": "DESSERT_DRINK",
+      "guiOrder": 40100,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 18,
+          "maximumStock": 32,
+          "price": 12
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 17,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_pumpkin_pie_slice",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:pumpkin_pie_slice",
+      "displayName": "南瓜派切片",
+      "stallType": "PASTURE",
+      "productType": "DESSERT_OR_FEAST",
+      "guiCategory": "DESSERT_DRINK",
+      "guiOrder": 40110,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 18,
+          "maximumStock": 32,
+          "price": 12
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 17,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_sweet_berry_cheesecake",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:sweet_berry_cheesecake",
+      "displayName": "甜浆果芝士派",
+      "stallType": "PASTURE",
+      "productType": "DESSERT_OR_FEAST",
+      "guiCategory": "DESSERT_DRINK",
+      "guiOrder": 40120,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 18,
+          "maximumStock": 32,
+          "price": 12
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 17,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_sweet_berry_cheesecake_slice",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:sweet_berry_cheesecake_slice",
+      "displayName": "甜浆果芝士派切片",
+      "stallType": "PASTURE",
+      "productType": "DESSERT_OR_FEAST",
+      "guiCategory": "DESSERT_DRINK",
+      "guiOrder": 40130,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 18,
+          "maximumStock": 32,
+          "price": 12
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 17,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_sweet_berry_cookie",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:sweet_berry_cookie",
+      "displayName": "甜浆果曲奇",
+      "stallType": "PASTURE",
+      "productType": "DESSERT_OR_FEAST",
+      "guiCategory": "DESSERT_DRINK",
+      "guiOrder": 40140,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 18,
+          "maximumStock": 32,
+          "price": 12
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 17,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "amount": 32,
+        "maximumInterval": 180
+      }
+    },
+    {
+      "productId": "farmersdelight_apple_cider",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:apple_cider",
+      "displayName": "苹果酒",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_DRINK",
+      "guiCategory": "DESSERT_DRINK",
+      "guiOrder": 40150,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 4,
+      "maximumStock": 48,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 25,
+          "maximumStock": 48,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 24,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_hot_cocoa",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:hot_cocoa",
+      "displayName": "热可可",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_DRINK",
+      "guiCategory": "DESSERT_DRINK",
+      "guiOrder": 40160,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 4,
+      "maximumStock": 48,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 25,
+          "maximumStock": 48,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 24,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "farmersdelight_melon_juice",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:melon_juice",
+      "displayName": "西瓜汁",
+      "stallType": "PASTURE",
+      "productType": "PREPARED_DRINK",
+      "guiCategory": "DESSERT_DRINK",
+      "guiOrder": 40170,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 4,
+      "maximumStock": 48,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 25,
+          "maximumStock": 48,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 24,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "twilightforest_twilight_oak_log",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:twilight_oak_log",
+      "displayName": "暮色橡木原木",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "GENERAL",
+      "guiOrder": 90,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "amount": 64,
+        "maximumInterval": 12
+      }
+    },
+    {
+      "productId": "twilightforest_canopy_log",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:canopy_log",
+      "displayName": "苍穹原木",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "GENERAL",
+      "guiOrder": 100,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "amount": 64,
+        "maximumInterval": 12
+      }
+    },
+    {
+      "productId": "twilightforest_dark_log",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:dark_log",
+      "displayName": "黑木原木",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "GENERAL",
+      "guiOrder": 110,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "amount": 64,
+        "maximumInterval": 12
+      }
+    },
+    {
+      "productId": "twilightforest_mangrove_log",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:mangrove_log",
+      "displayName": "暮色红树原木",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "GENERAL",
+      "guiOrder": 120,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "amount": 64,
+        "maximumInterval": 12
+      }
+    },
+    {
+      "productId": "twilightforest_torchberries",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:torchberries",
+      "displayName": "火炬浆果",
+      "stallType": "MINER",
+      "productType": "CAVE_MATERIAL",
+      "guiCategory": "GENERAL",
+      "guiOrder": 90,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 12,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "twilightforest_liveroot",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:liveroot",
+      "displayName": "活根",
+      "stallType": "MINER",
+      "productType": "RARE_MATERIAL",
+      "guiCategory": "GENERAL",
+      "guiOrder": 100,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 48,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 40,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 26,
+          "maximumStock": 48,
+          "price": 8
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 25,
+          "price": 14
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 26,
+          "maximumStock": 39,
+          "price": 4
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 25,
+          "price": 7
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "twilightforest_raw_ironwood",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:raw_ironwood",
+      "displayName": "粗铁木",
+      "stallType": "MINER",
+      "productType": "RARE_MATERIAL",
+      "guiCategory": "GENERAL",
+      "guiOrder": 110,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 48,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 40,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 26,
+          "maximumStock": 48,
+          "price": 10
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 25,
+          "price": 16
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 26,
+          "maximumStock": 39,
+          "price": 5
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 25,
+          "price": 8
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "twilightforest_iron_berry",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:iron_berry",
+      "displayName": "铁矿莓",
+      "stallType": "MINER",
+      "productType": "OREBERRY",
+      "guiCategory": "GENERAL",
+      "guiOrder": 120,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "twilightforest_copper_berry",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:copper_berry",
+      "displayName": "铜矿莓",
+      "stallType": "MINER",
+      "productType": "OREBERRY",
+      "guiCategory": "GENERAL",
+      "guiOrder": 130,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "twilightforest_gold_berry",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:gold_berry",
+      "displayName": "金矿莓",
+      "stallType": "MINER",
+      "productType": "OREBERRY",
+      "guiCategory": "GENERAL",
+      "guiOrder": 140,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 0,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 34,
+          "maximumStock": 64,
+          "price": 6
+        },
+        {
+          "minimumStock": 2,
+          "maximumStock": 33,
+          "price": 10
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 34,
+          "maximumStock": 55,
+          "price": 3
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 33,
+          "price": 5
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "twilightforest_deadrock",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:deadrock",
+      "displayName": "死岩",
+      "stallType": "QUARRY",
+      "productType": "NATURAL_BLOCK",
+      "guiCategory": "GENERAL",
+      "guiOrder": 90,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "twilightforest_weathered_deadrock",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:weathered_deadrock",
+      "displayName": "风化死岩",
+      "stallType": "QUARRY",
+      "productType": "NATURAL_BLOCK",
+      "guiCategory": "GENERAL",
+      "guiOrder": 100,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "twilightforest_raven_feather",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:raven_feather",
+      "displayName": "渡鸦羽毛",
+      "stallType": "PASTURE",
+      "productType": "ANIMAL_MATERIAL",
+      "guiCategory": "FARM",
+      "guiOrder": 10130,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "twilightforest_blackberry",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:blackberry",
+      "displayName": "黑莓",
+      "stallType": "PASTURE",
+      "productType": "CROP",
+      "guiCategory": "FARM",
+      "guiOrder": 10140,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "twilightforest_blueberry",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:blueberry",
+      "displayName": "蓝莓",
+      "stallType": "PASTURE",
+      "productType": "CROP",
+      "guiCategory": "FARM",
+      "guiOrder": 10150,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "twilightforest_raspberry",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:raspberry",
+      "displayName": "树莓",
+      "stallType": "PASTURE",
+      "productType": "CROP",
+      "guiCategory": "FARM",
+      "guiOrder": 10160,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "twilightforest_maloberry",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:maloberry",
+      "displayName": "桑葚",
+      "stallType": "PASTURE",
+      "productType": "CROP",
+      "guiCategory": "FARM",
+      "guiOrder": 10170,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 16,
+      "maximumStock": 96,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 80,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 96,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 48,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 49,
+          "maximumStock": 79,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 48,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "amount": 32,
+        "maximumInterval": 60
+      }
+    },
+    {
+      "productId": "twilightforest_naga_scale_buyback_only",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:naga_scale",
+      "displayName": "娜迦鳞片",
+      "stallType": "PASTURE",
+      "productType": "PROGRESSION_MATERIAL",
+      "guiCategory": "BOSS_BUYBACK",
+      "guiOrder": 50010,
+      "requiredAdvancement": "twilightforest:progress_naga",
+      "initialStock": 0,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": false,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 32,
+      "buyPriceTiers": [],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 16,
+          "maximumStock": 31,
+          "price": 6
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 15,
+          "price": 12
+        }
+      ],
+      "restock": {
+        "policy": "NONE",
+        "interval": 0,
+        "amount": 0
+      }
+    },
+    {
+      "productId": "twilightforest_steeleaf_ingot_buyback_only",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:steeleaf_ingot",
+      "displayName": "钢叶",
+      "stallType": "PASTURE",
+      "productType": "PROGRESSION_MATERIAL",
+      "guiCategory": "BOSS_BUYBACK",
+      "guiOrder": 50020,
+      "requiredAdvancement": "twilightforest:progress_labyrinth",
+      "initialStock": 0,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": false,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 32,
+      "buyPriceTiers": [],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 16,
+          "maximumStock": 31,
+          "price": 5
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 15,
+          "price": 10
+        }
+      ],
+      "restock": {
+        "policy": "NONE",
+        "interval": 0,
+        "amount": 0
+      }
+    },
+    {
+      "productId": "twilightforest_fiery_blood_buyback_only",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:fiery_blood",
+      "displayName": "炽热的血液",
+      "stallType": "PASTURE",
+      "productType": "PROGRESSION_MATERIAL",
+      "guiCategory": "BOSS_BUYBACK",
+      "guiOrder": 50030,
+      "requiredAdvancement": "twilightforest:progress_hydra",
+      "initialStock": 0,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": false,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 32,
+      "buyPriceTiers": [],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 16,
+          "maximumStock": 31,
+          "price": 10
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 15,
+          "price": 20
+        }
+      ],
+      "restock": {
+        "policy": "NONE",
+        "interval": 0,
+        "amount": 0
+      }
+    },
+    {
+      "productId": "twilightforest_fiery_tears_buyback_only",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:fiery_tears",
+      "displayName": "炽热之泪",
+      "stallType": "PASTURE",
+      "productType": "PROGRESSION_MATERIAL",
+      "guiCategory": "BOSS_BUYBACK",
+      "guiOrder": 50040,
+      "requiredAdvancement": "twilightforest:progress_ur_ghast",
+      "initialStock": 0,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": false,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 32,
+      "buyPriceTiers": [],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 16,
+          "maximumStock": 31,
+          "price": 12
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 15,
+          "price": 24
+        }
+      ],
+      "restock": {
+        "policy": "NONE",
+        "interval": 0,
+        "amount": 0
+      }
+    },
+    {
+      "productId": "twilightforest_carminite_buyback_only",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:carminite",
+      "displayName": "砷铅铁矿石",
+      "stallType": "PASTURE",
+      "productType": "PROGRESSION_MATERIAL",
+      "guiCategory": "BOSS_BUYBACK",
+      "guiOrder": 50050,
+      "requiredAdvancement": "twilightforest:progress_ur_ghast",
+      "initialStock": 0,
+      "minimumStock": 0,
+      "maximumStock": 32,
+      "allowPlayerBuy": false,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 32,
+      "buyPriceTiers": [],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 16,
+          "maximumStock": 31,
+          "price": 9
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 15,
+          "price": 18
+        }
+      ],
+      "restock": {
+        "policy": "NONE",
+        "interval": 0,
+        "amount": 0
+      }
+    }
+  ]
+}

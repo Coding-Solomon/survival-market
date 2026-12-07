@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "survivalmarket-integration-probe",
+  "version": "1.0.0",
+  "name": "Survival Market Integration Test Probe",
+  "environment": "*",
+  "entrypoints": {
+    "server": [
+      "dev.shlomo.survivalmarket.integrationprobe.IntegrationProbeMod"
+    ],
+    "client": [
+      "dev.shlomo.survivalmarket.integrationprobe.ClientProbeMod"
+    ],
+    "fabric-gametest": [
+      "dev.shlomo.survivalmarket.integrationprobe.MarketGameTests",
+      "dev.shlomo.survivalmarket.integrationprobe.ExpansionGameTests",
+      "dev.shlomo.survivalmarket.integrationprobe.ReloadGameTests"
+    ]
+  },
+  "depends": {
+    "survivalmarket": "*",
+    "ganyssurface": "*",
+    "farmersdelight": "*",
+    "twilightforest": "*"
+  }
+}

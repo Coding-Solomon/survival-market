@@ -1,0 +1,3351 @@
+{
+  "schemaVersion": 1,
+  "timeUnit": "SECONDS",
+  "existingWorldStartEmpty": true,
+  "guiCategories": [
+    {
+      "id": "MINERAL",
+      "title": "扩展矿物",
+      "order": 5,
+      "requiredMod": null
+    },
+    {
+      "id": "STONE",
+      "title": "扩展石材",
+      "order": 6,
+      "requiredMod": null
+    },
+    {
+      "id": "RAW_FOOD",
+      "title": "农牧原料",
+      "order": 15,
+      "requiredMod": null
+    },
+    {
+      "id": "GANY_KITCHEN",
+      "title": "Gany 茶点",
+      "order": 25,
+      "requiredMod": "ganyssurface"
+    }
+  ],
+  "products": [
+    {
+      "productId": "expansion_minecraft_charcoal",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:charcoal",
+      "displayName": "木炭",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1000,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_flint",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:flint",
+      "displayName": "燧石",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1010,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_iron_nugget",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:iron_nugget",
+      "displayName": "铁粒",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1020,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_gold_nugget",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:gold_nugget",
+      "displayName": "金粒",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1030,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_gold_ingot",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:gold_ingot",
+      "displayName": "金锭",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1040,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_diamond",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:diamond",
+      "displayName": "钻石",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1050,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 8
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 9
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 4
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "maximumInterval": 180,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_emerald",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:emerald",
+      "displayName": "绿宝石",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1060,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 7
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 3
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_quartz",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:quartz",
+      "displayName": "下界石英",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1070,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_amethyst_shard",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:amethyst_shard",
+      "displayName": "紫水晶碎片",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1080,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_prismarine_shard",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:prismarine_shard",
+      "displayName": "海晶碎片",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1090,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_prismarine_crystals",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:prismarine_crystals",
+      "displayName": "海晶砂粒",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1100,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_glowstone_dust",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:glowstone_dust",
+      "displayName": "荧石粉",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1110,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_coal_ore",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:coal_ore",
+      "displayName": "煤矿石",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1120,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_iron_ore",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:iron_ore",
+      "displayName": "铁矿石",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1130,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_copper_ore",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:copper_ore",
+      "displayName": "铜矿石",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1140,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_gold_ore",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:gold_ore",
+      "displayName": "金矿石",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1150,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_redstone_ore",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:redstone_ore",
+      "displayName": "红石矿石",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1160,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_lapis_ore",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:lapis_ore",
+      "displayName": "青金石矿石",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1170,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_diamond_ore",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:diamond_ore",
+      "displayName": "钻石矿石",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1180,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 10
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 11
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 5
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "maximumInterval": 180,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_emerald_ore",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:emerald_ore",
+      "displayName": "绿宝石矿石",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1190,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 8
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 9
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 4
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "maximumInterval": 180,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_deepslate_coal_ore",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:deepslate_coal_ore",
+      "displayName": "深层煤矿石",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1200,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_deepslate_iron_ore",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:deepslate_iron_ore",
+      "displayName": "深层铁矿石",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1210,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_deepslate_gold_ore",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:deepslate_gold_ore",
+      "displayName": "深层金矿石",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1220,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_deepslate_diamond_ore",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:deepslate_diamond_ore",
+      "displayName": "深层钻石矿石",
+      "stallType": "MINER",
+      "productType": "MINERAL",
+      "guiCategory": "MINERAL",
+      "guiOrder": 1230,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 10
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 11
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 5
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "maximumInterval": 180,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_mossy_cobblestone",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:mossy_cobblestone",
+      "displayName": "苔石",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1000,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_stone_bricks",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:stone_bricks",
+      "displayName": "石砖",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1010,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_mossy_stone_bricks",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:mossy_stone_bricks",
+      "displayName": "苔石砖",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1020,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_cracked_stone_bricks",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:cracked_stone_bricks",
+      "displayName": "裂纹石砖",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1030,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_smooth_stone",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:smooth_stone",
+      "displayName": "平滑石头",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1040,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_cobbled_deepslate",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:cobbled_deepslate",
+      "displayName": "深板岩圆石",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1050,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_deepslate",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:deepslate",
+      "displayName": "深板岩",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1060,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_polished_deepslate",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:polished_deepslate",
+      "displayName": "磨制深板岩",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1070,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_deepslate_bricks",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:deepslate_bricks",
+      "displayName": "深板岩砖",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1080,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_deepslate_tiles",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:deepslate_tiles",
+      "displayName": "深板岩瓦",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1090,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_tuff",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:tuff",
+      "displayName": "凝灰岩",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1100,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_polished_tuff",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:polished_tuff",
+      "displayName": "磨制凝灰岩",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1110,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_tuff_bricks",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:tuff_bricks",
+      "displayName": "凝灰岩砖",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1120,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_calcite",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:calcite",
+      "displayName": "方解石",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1130,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_dripstone_block",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:dripstone_block",
+      "displayName": "滴水石块",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1140,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_basalt",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:basalt",
+      "displayName": "玄武岩",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1150,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_blackstone",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:blackstone",
+      "displayName": "黑石",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1160,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_polished_blackstone",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:polished_blackstone",
+      "displayName": "磨制黑石",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1170,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_polished_blackstone_bricks",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:polished_blackstone_bricks",
+      "displayName": "磨制黑石砖",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1180,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_bricks",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:bricks",
+      "displayName": "红砖块",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1190,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_mud_bricks",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:mud_bricks",
+      "displayName": "泥砖",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1200,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_sandstone",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:sandstone",
+      "displayName": "砂岩",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1210,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_red_sandstone",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:red_sandstone",
+      "displayName": "红砂岩",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1220,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_red_sand",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:red_sand",
+      "displayName": "红沙",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "STONE",
+      "guiOrder": 1230,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_farmersdelight_bacon",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:bacon",
+      "displayName": "生培根",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 1000,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_farmersdelight_chicken_cuts",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:chicken_cuts",
+      "displayName": "生鸡肉丁",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 1010,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_farmersdelight_cod_slice",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:cod_slice",
+      "displayName": "生鳕鱼片",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 1020,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_farmersdelight_ham",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:ham",
+      "displayName": "火腿",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 1030,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_farmersdelight_minced_beef",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:minced_beef",
+      "displayName": "牛肉馅",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 1040,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_farmersdelight_mutton_chops",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:mutton_chops",
+      "displayName": "生羊排",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 1050,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_farmersdelight_salmon_slice",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:salmon_slice",
+      "displayName": "生鲑鱼片",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 1060,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_farmersdelight_cabbage_leaf",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:cabbage_leaf",
+      "displayName": "卷心菜叶",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 1070,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_farmersdelight_raw_pasta",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:raw_pasta",
+      "displayName": "生意面",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 1080,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_farmersdelight_wheat_dough",
+      "sourceMod": "farmersdelight",
+      "itemId": "farmersdelight:wheat_dough",
+      "displayName": "面团",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 1090,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_egg",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:egg",
+      "displayName": "鸡蛋",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 2000,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_wheat",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:wheat",
+      "displayName": "小麦",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 2010,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_carrot",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:carrot",
+      "displayName": "胡萝卜",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 2020,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_potato",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:potato",
+      "displayName": "马铃薯",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 2030,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_beetroot",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:beetroot",
+      "displayName": "甜菜根",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 2040,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_sweet_berries",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:sweet_berries",
+      "displayName": "甜浆果",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 2050,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_cocoa_beans",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:cocoa_beans",
+      "displayName": "可可豆",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 2060,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_apple",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:apple",
+      "displayName": "苹果",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "RAW_FOOD",
+      "guiOrder": 2070,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_ganyssurface_cooked_egg",
+      "sourceMod": "ganyssurface",
+      "itemId": "ganyssurface:cooked_egg",
+      "displayName": "水煮蛋",
+      "stallType": "PASTURE",
+      "productType": "COOKED_FOOD",
+      "guiCategory": "GANY_KITCHEN",
+      "guiOrder": 1000,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_ganyssurface_cup_of_tea",
+      "sourceMod": "ganyssurface",
+      "itemId": "ganyssurface:cup_of_tea",
+      "displayName": "一杯茶",
+      "stallType": "PASTURE",
+      "productType": "COOKED_FOOD",
+      "guiCategory": "GANY_KITCHEN",
+      "guiOrder": 1010,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_minecraft_diamond_helmet",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:diamond_helmet",
+      "displayName": "钻石头盔",
+      "stallType": "DIAMOND_CRAFTER",
+      "productType": "DIAMOND_ARMOR",
+      "guiCategory": "GENERAL",
+      "guiOrder": 1000,
+      "requiredAdvancement": null,
+      "initialStock": 1,
+      "minimumStock": 0,
+      "maximumStock": 3,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 2,
+          "maximumStock": 3,
+          "price": 10
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 1,
+          "price": 15
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "maximumInterval": 180,
+        "amount": 1
+      }
+    },
+    {
+      "productId": "expansion_minecraft_diamond_chestplate",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:diamond_chestplate",
+      "displayName": "钻石胸甲",
+      "stallType": "DIAMOND_CRAFTER",
+      "productType": "DIAMOND_ARMOR",
+      "guiCategory": "GENERAL",
+      "guiOrder": 1010,
+      "requiredAdvancement": null,
+      "initialStock": 1,
+      "minimumStock": 0,
+      "maximumStock": 3,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 2,
+          "maximumStock": 3,
+          "price": 14
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 1,
+          "price": 20
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "maximumInterval": 180,
+        "amount": 1
+      }
+    },
+    {
+      "productId": "expansion_minecraft_diamond_leggings",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:diamond_leggings",
+      "displayName": "钻石护腿",
+      "stallType": "DIAMOND_CRAFTER",
+      "productType": "DIAMOND_ARMOR",
+      "guiCategory": "GENERAL",
+      "guiOrder": 1020,
+      "requiredAdvancement": null,
+      "initialStock": 1,
+      "minimumStock": 0,
+      "maximumStock": 3,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 2,
+          "maximumStock": 3,
+          "price": 12
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 1,
+          "price": 18
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "maximumInterval": 180,
+        "amount": 1
+      }
+    },
+    {
+      "productId": "expansion_minecraft_diamond_boots",
+      "sourceMod": "minecraft",
+      "itemId": "minecraft:diamond_boots",
+      "displayName": "钻石靴子",
+      "stallType": "DIAMOND_CRAFTER",
+      "productType": "DIAMOND_ARMOR",
+      "guiCategory": "GENERAL",
+      "guiOrder": 1030,
+      "requiredAdvancement": null,
+      "initialStock": 1,
+      "minimumStock": 0,
+      "maximumStock": 3,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 2,
+          "maximumStock": 3,
+          "price": 10
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 1,
+          "price": 15
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "maximumInterval": 180,
+        "amount": 1
+      }
+    }
+  ]
+}

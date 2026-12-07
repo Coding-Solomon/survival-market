@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "survivalmarket:trading_board",
+  "pattern": [
+    "PPP",
+    "SAS",
+    "PPP"
+  ],
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "A": "minecraft:paper"
+  },
+  "result": {
+    "id": "survivalmarket:trading_board",
+    "count": 1
+  },
+  "show_notification": true
+}
