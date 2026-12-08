@@ -36,27 +36,6 @@ public final class GenerationService {
 		WorldBudgetPlan budget = state.budget();
 		Counters counters = new Counters();
 
-		coinChest(
-			state,
-			backend,
-			counters,
-			"startup-chest",
-			GenerationKind.STARTUP_CHEST,
-			backendSafeSurface(backend, spawn.offset(MarketLayout.STARTUP_CHEST_OFFSET)),
-			budget.startupChestCoins()
-		);
-		for (BuriedCoinPlanner.BuriedCoin buried : BuriedCoinPlanner.plan(budget.buriedCoins())) {
-			coinChest(
-				state,
-				backend,
-				counters,
-				buried.generationId(),
-				GenerationKind.BURIED_CHEST,
-				spawn.offset(buried.offset()),
-				buried.amount()
-			);
-		}
-
 		marketBlock(state, backend, counters, spawn, MarketLayout.TRADING_BOARD);
 		List<MarketLayout.StallPlacement> stalls = MarketLayout.stalls();
 		for (int index = 0; index < stalls.size(); index++) {
@@ -76,31 +55,6 @@ public final class GenerationService {
 		}
 		WorldBudgetService.validate(state.budget(), state.ledgerSnapshot());
 		return counters.result();
-	}
-
-	private static BlockPos backendSafeSurface(GenerationBackend backend, BlockPos position) {
-		return backend.surface(position);
-	}
-
-	private static void coinChest(
-		MarketState state,
-		GenerationBackend backend,
-		Counters counters,
-		String generationId,
-		GenerationKind kind,
-		BlockPos position,
-		long amount
-	) {
-		if (state.generation(generationId).isPresent()) {
-			counters.skipped++;
-			return;
-		}
-		if (!backend.placeCoinChest(generationId, position, amount)) {
-			counters.blocked++;
-			return;
-		}
-		state.completeGeneration(generationId, kind, amount, position);
-		counters.completed++;
 	}
 
 	/** @return 1 when newly placed, 0 when already recorded, or -1 when blocked. */

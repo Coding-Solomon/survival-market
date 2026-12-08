@@ -147,12 +147,12 @@ CATALOG.parent.mkdir(parents=True)
         "pack_format": 107,
         "min_format": [107, 1],
         "max_format": [107, 1],
-        "description": "生存集市 0.12.2：72 种扩展商品"
+        "description": "生存集市 0.13.0：72 种扩展商品"
     }
 }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 CATALOG.write_text(json.dumps(root, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-zip_path = ROOT / "build" / "libs" / "survival-market-expansion-0.12.2.zip"
+zip_path = ROOT / "build" / "libs" / "survival-market-expansion-0.13.0.zip"
 zip_path.parent.mkdir(parents=True, exist_ok=True)
 with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as archive:
     for path in sorted(PACK.rglob("*")):

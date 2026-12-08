@@ -50,6 +50,19 @@ final class MarketStateTest {
 	}
 
 	@Test
+	void onlyLegacyChestsCanBeReversedIntoExplorationBudget() {
+		MarketState state = initializedState();
+		state.completeGeneration("startup-chest", GenerationKind.STARTUP_CHEST, 32, BlockPos.ZERO);
+		state.completeGeneration("natural", GenerationKind.EXPLORATION_CHEST, 3, BlockPos.ZERO.east());
+
+		assertTrue(state.reverseLegacyGeneration("startup-chest"));
+		assertFalse(state.reverseLegacyGeneration("startup-chest"));
+		assertFalse(state.reverseLegacyGeneration("natural"));
+		assertEquals(3, state.ledgerSnapshot().generatedTotal());
+		assertEquals(925, state.ledgerSnapshot().pendingGeneration());
+	}
+
+	@Test
 	void damagedLedgerOrGenerationRecordsAreRejected() {
 		MarketState state = initializedState();
 		state.completeGeneration("startup-chest", GenerationKind.STARTUP_CHEST, 32, BlockPos.ZERO);

@@ -42,7 +42,9 @@ with zipfile.ZipFile(JAR) as archive:
         "dev/shlomo/survivalmarket/storage/MarketStateStore.class",
         "dev/shlomo/survivalmarket/worldgen/GenerationService.class",
         "dev/shlomo/survivalmarket/worldgen/MinecraftGenerationBackend.class",
-        "dev/shlomo/survivalmarket/worldgen/BuriedCoinPlanner.class",
+        "dev/shlomo/survivalmarket/worldgen/LegacyChestMigration.class",
+        "dev/shlomo/survivalmarket/exploration/ExplorationLootPlanner.class",
+        "dev/shlomo/survivalmarket/exploration/ExplorationLootService.class",
         "dev/shlomo/survivalmarket/worldgen/MarketLayout.class",
         "dev/shlomo/survivalmarket/config/MarketGenerationConfig.class",
         "dev/shlomo/survivalmarket/registry/ModEvents.class",
@@ -100,7 +102,7 @@ if fabric.get("version") != VERSION:
     errors.append(f"JAR 版本未正确展开：{fabric.get('version')!r}")
 if fabric.get("id") != "survivalmarket":
     errors.append(f"JAR Mod ID 不正确：{fabric.get('id')!r}")
-if set(fabric.get("suggests", {})) != {"ganyssurface", "farmersdelight", "twilightforest"}:
+if set(fabric.get("suggests", {})) != {"ganyssurface", "ganysnether", "farmersdelight", "twilightforest"}:
     errors.append("JAR 可选联动范围不正确")
 
 if errors:

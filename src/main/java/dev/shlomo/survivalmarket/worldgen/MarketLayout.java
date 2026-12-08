@@ -11,7 +11,6 @@ import net.minecraft.resources.Identifier;
 
 /** Fixed, registry-independent offsets; safe to use in plain unit tests. */
 public final class MarketLayout {
-	public static final BlockPos STARTUP_CHEST_OFFSET = new BlockPos(4, 0, 0);
 	public static final BlockPlacement TRADING_BOARD = new BlockPlacement(
 		"market-block:trading-board",
 		new BlockPos(0, 0, 5),

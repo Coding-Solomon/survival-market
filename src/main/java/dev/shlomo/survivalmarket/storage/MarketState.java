@@ -192,6 +192,20 @@ public final class MarketState extends SavedData {
 		return true;
 	}
 
+	public synchronized boolean reverseLegacyGeneration(String generationId) {
+		GenerationState generation = this.generations.get(generationId);
+		if (generation == null || generation.kind() != GenerationKind.STARTUP_CHEST
+			&& generation.kind() != GenerationKind.BURIED_CHEST) {
+			return false;
+		}
+		if (generation.amount() > 0) {
+			requireLedger().unmarkGenerated(generationId, generation.amount());
+		}
+		this.generations.remove(generationId);
+		setDirty();
+		return true;
+	}
+
 	public synchronized boolean completeStallPrincipal(
 		String generationId,
 		StallType type,

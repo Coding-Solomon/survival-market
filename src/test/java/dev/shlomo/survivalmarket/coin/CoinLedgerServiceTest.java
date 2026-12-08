@@ -47,6 +47,18 @@ final class CoinLedgerServiceTest {
 	}
 
 	@Test
+	void untouchedLegacyGrantCanReturnToPendingBudgetExactlyOnce() {
+		CoinLedgerService service = initializedService(32, 256, 640);
+		service.markGenerated("startup-chest", 32);
+
+		service.unmarkGenerated("startup-chest", 32);
+
+		assertEquals(0, service.snapshot().generatedTotal());
+		assertEquals(928, service.snapshot().pendingGeneration());
+		assertThrows(IllegalArgumentException.class, () -> service.unmarkGenerated("startup-chest", 32));
+	}
+
+	@Test
 	void destructionReducesSupplyWithoutChangingInitialBudget() {
 		CoinLedgerService service = initializedService(0, 10, 0);
 		service.markGenerated("buried", 10);

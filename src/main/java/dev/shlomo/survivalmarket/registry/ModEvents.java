@@ -3,13 +3,16 @@ package dev.shlomo.survivalmarket.registry;
 import dev.shlomo.survivalmarket.MarketRuntime;
 import dev.shlomo.survivalmarket.SurvivalMarketMod;
 import dev.shlomo.survivalmarket.config.MarketGenerationConfig;
+import dev.shlomo.survivalmarket.exploration.ExplorationLootService;
 import dev.shlomo.survivalmarket.storage.MarketState;
 import dev.shlomo.survivalmarket.storage.MarketStateStore;
 import dev.shlomo.survivalmarket.worldgen.GenerationResult;
+import dev.shlomo.survivalmarket.worldgen.LegacyChestMigration;
 import dev.shlomo.survivalmarket.worldgen.GenerationService;
 import dev.shlomo.survivalmarket.worldgen.MinecraftGenerationBackend;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
+import net.fabricmc.fabric.api.event.player.UseBlockCallback;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
@@ -23,6 +26,12 @@ public final class ModEvents {
 		ServerLifecycleEvents.SERVER_STARTED.register(ModEvents::onServerStarted);
 		ServerLifecycleEvents.END_DATA_PACK_RELOAD.register(ModEvents::onDataPackReloaded);
 		ServerTickEvents.END_SERVER_TICK.register(ModEvents::onServerTick);
+		UseBlockCallback.EVENT.register((player, world, hand, hitResult) -> {
+			if (world instanceof ServerLevel level) {
+				return ExplorationLootService.onUseContainer(player, level, hitResult.getBlockPos());
+			}
+			return net.minecraft.world.InteractionResult.PASS;
+		});
 	}
 
 	private static void onServerStarted(MinecraftServer server) {
@@ -34,6 +43,13 @@ public final class ModEvents {
 			ServerLevel overworld = server.overworld();
 			MarketState state = MarketStateStore.get(server);
 			boolean existingWorld = state.isInitialized();
+			LegacyChestMigration.MigrationResult migration = LegacyChestMigration.migrate(overworld, state);
+			if (migration.reclaimedChests() > 0 || migration.retainedChests() > 0) {
+				SurvivalMarketMod.LOGGER.info(
+					"Legacy coin chest migration: reclaimedChests={}, reclaimedCoins={}, retainedChests={}",
+					migration.reclaimedChests(), migration.reclaimedCoins(), migration.retainedChests()
+				);
+			}
 			GenerationResult result = new GenerationService().generate(
 				state,
 				config.toBudgetPlan(),

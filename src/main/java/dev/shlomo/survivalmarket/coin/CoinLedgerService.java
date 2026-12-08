@@ -73,6 +73,22 @@ public final class CoinLedgerService {
 		return new LedgerChange(true, amount, this.ledger.snapshot(), "coin.generation.applied");
 	}
 
+	/** Reverses an untouched legacy grant so its budget can be issued as exploration loot. */
+	public synchronized void unmarkGenerated(String generationId, long amount) {
+		CoinLedger current = requireInitialized();
+		Long previousAmount = this.generationOperations.get(generationId);
+		if (previousAmount == null || previousAmount != amount || amount <= 0) {
+			throw new IllegalArgumentException("Generation grant does not match the requested reversal");
+		}
+		this.generationOperations.remove(generationId);
+		this.ledger = new CoinLedger(
+			current.initialTotal(),
+			Math.addExact(current.pendingGeneration(), amount),
+			Math.subtractExact(current.generatedTotal(), amount),
+			current.destroyedTotal()
+		);
+	}
+
 	public synchronized LedgerChange markDestroyed(DestructionSource source, long amount) {
 		CoinLedger current = requireInitialized();
 		Objects.requireNonNull(source, "source");

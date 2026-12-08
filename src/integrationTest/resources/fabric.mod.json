@@ -13,6 +13,7 @@
     ],
     "fabric-gametest": [
       "dev.shlomo.survivalmarket.integrationprobe.MarketGameTests",
+      "dev.shlomo.survivalmarket.integrationprobe.ExplorationGameTests",
       "dev.shlomo.survivalmarket.integrationprobe.ExpansionGameTests",
       "dev.shlomo.survivalmarket.integrationprobe.ReloadGameTests"
     ]

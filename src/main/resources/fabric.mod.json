@@ -3,7 +3,7 @@
   "id": "survivalmarket",
   "version": "${version}",
   "name": "Survival Market",
-  "description": "固定总量金币、世界集市存档、只读商品目录与可选模组联动。",
+  "description": "固定总量金币、三维天然宝箱探索产出、世界集市存档与可选模组联动。",
   "authors": [
     "shlomo"
   ],
@@ -24,6 +24,7 @@
   "suggests": {
     "ganyssurface": "*",
     "farmersdelight": "*",
-    "twilightforest": "*"
+    "twilightforest": "*",
+    "ganysnether": "*"
   }
 }

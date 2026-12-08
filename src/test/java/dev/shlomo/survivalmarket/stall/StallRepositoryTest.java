@@ -170,17 +170,9 @@ final class StallRepositoryTest {
 	}
 
 	private static final class FakeBackend implements GenerationBackend {
-		private final Map<String, Long> chests = new HashMap<>();
-
 		@Override
 		public BlockPos surface(BlockPos position) {
 			return position.atY(80);
-		}
-
-		@Override
-		public boolean placeCoinChest(String generationId, BlockPos position, long amount) {
-			this.chests.putIfAbsent(generationId, amount);
-			return true;
 		}
 
 		@Override

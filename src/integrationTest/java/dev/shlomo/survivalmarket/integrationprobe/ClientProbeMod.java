@@ -49,6 +49,7 @@ public final class ClientProbeMod implements ClientModInitializer {
 	private int ticks;
 	private int phaseTicks;
 	private int initialJournal = -1;
+	private long initialGenerated = -1;
 	private volatile boolean prepared;
 	private volatile boolean prepareStarted;
 	private volatile boolean queryStarted;
@@ -126,6 +127,7 @@ public final class ClientProbeMod implements ClientModInitializer {
 				ServerPlayer player = server.getPlayerList().getPlayer(playerId);
 				require(player != null, "Integrated-server player is missing");
 				this.initialJournal = state.tradeLog().size();
+				this.initialGenerated = state.ledgerSnapshot().generatedTotal();
 				require(this.initialJournal == 4 || this.initialJournal == 6,
 					"Expected the copied server-test journal to contain 4 or 6 entries, got " + this.initialJournal);
 				StallState initial = state.stall(StallType.PASTURE).orElseThrow();
@@ -450,13 +452,13 @@ public final class ClientProbeMod implements ClientModInitializer {
 		return count;
 	}
 
-	private static void assertFinalState(ServerSnapshot current) {
+	private void assertFinalState(ServerSnapshot current) {
 		require(current.stock() == 32, "Final tea stock is not 32");
 		require(current.principal() == 130, "Final pasture principal is not 130");
 		require(current.coins() == 63, "Final player coin balance is not 63");
 		require(current.tea() == 0, "Purchased tea was not sold back");
-		require(current.ledgerInitial() == 928 && current.ledgerGenerated() == 672 && current.ledgerDestroyed() == 0,
-			"Fixed world coin ledger changed during client trade");
+		require(current.ledgerInitial() == 928 && current.ledgerGenerated() == initialGenerated
+			&& current.ledgerDestroyed() == 0, "Fixed world coin ledger changed during client trade");
 		require(current.restocks() == 192, "Expected 192 persisted restock schedules, got " + current.restocks());
 	}
 

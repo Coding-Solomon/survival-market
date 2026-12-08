@@ -83,7 +83,7 @@ for path in (ROOT / "src" / "main" / "java" / "dev" / "shlomo" / "survivalmarket
 fabric = json.loads((RESOURCES / "fabric.mod.json").read_text(encoding="utf-8"))
 if fabric["id"] != "survivalmarket":
     errors.append("Mod ID 不正确")
-if set(fabric["suggests"]) != {"ganyssurface", "farmersdelight", "twilightforest"}:
+if set(fabric["suggests"]) != {"ganyssurface", "ganysnether", "farmersdelight", "twilightforest"}:
     errors.append("可选联动范围不正确")
 if "ganysnether" in fabric.get("depends", {}) or "ganysend" in fabric.get("depends", {}):
     errors.append("剔除模组被错误设为依赖")
