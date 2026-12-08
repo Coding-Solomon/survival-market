@@ -24,7 +24,7 @@ import net.minecraft.world.item.Items;
 
 /** Real enabled-world data-pack registration and a half-stack miner trade. */
 public final class ExpansionGameTests {
-	private static final String PRODUCT_ID = "expansion_minecraft_charcoal";
+	private static final String PRODUCT_ID = "expansion_minecraft_observer";
 
 	public ExpansionGameTests() {
 	}
@@ -32,9 +32,16 @@ public final class ExpansionGameTests {
 	@GameTest(maxTicks = 100)
 	public void realExpansionTradeAndReload(GameTestHelper helper) {
 		MarketState state = MarketStateStore.get(helper.getLevel().getServer());
+		helper.assertTrue(MarketRuntime.verifyIntegrationCatalog().missingItems().isEmpty(),
+			"Every enabled expansion item must exist in the real registry");
+		for (StallType stall : StallType.values()) {
+			var products = MarketRuntime.catalog().catalog().forStall(stall);
+			helper.assertTrue(MarketRuntime.catalog().catalog().visibleCategories(products).size()
+				<= GuiLayout.CATEGORY_SLOTS.size(), "Too many categories for " + stall);
+		}
 		ProductDefinition product = MarketRuntime.catalog().catalog().find(PRODUCT_ID).orElseThrow();
-		Item charcoal = BuiltInRegistries.ITEM.getOptional(product.itemId()).orElseThrow();
-		helper.assertValueEqual(Items.CHARCOAL, charcoal, "Real registered expansion item");
+		Item observer = BuiltInRegistries.ITEM.getOptional(product.itemId()).orElseThrow();
+		helper.assertValueEqual(Items.OBSERVER, observer, "Real registered expansion item");
 		StallState initial = state.stall(StallType.MINER).orElseThrow();
 		helper.assertValueEqual(32L, initial.stock(PRODUCT_ID), "Data-pack initial half-stack stock");
 		var priorTrades = state.tradeLog().stream().filter(entry -> entry.productId().equals(PRODUCT_ID)).toList();
@@ -62,25 +69,25 @@ public final class ExpansionGameTests {
 		helper.assertTrue(player.containerMenu instanceof MarketMenu, "Expansion board menu did not open");
 		MarketMenu menu = (MarketMenu) player.containerMenu;
 		menu.clicked(GuiLayout.BOARD_STALL_SLOTS.get(1), 0, ContainerInput.PICKUP, player);
-		menu.clicked(GuiLayout.CATEGORY_SLOTS.get(1), 0, ContainerInput.PICKUP, player);
-		int productSlot = findProductSlot(menu, charcoal);
-		helper.assertTrue(productSlot >= 0, "Data-pack charcoal was not visible in the miner category");
+		menu.clicked(GuiLayout.CATEGORY_SLOTS.get(2), 0, ContainerInput.PICKUP, player);
+		int productSlot = findProductSlot(menu, observer);
+		helper.assertTrue(productSlot >= 0, "Data-pack observer was not visible in the redstone category");
 		menu.clicked(productSlot, 0, ContainerInput.PICKUP, player);
 		menu.clicked(GuiLayout.DETAIL_BUY_ONE, 0, ContainerInput.PICKUP, player);
-		helper.assertValueEqual(125L, count(player, ModItems.COIN), "Expansion purchase coins");
-		helper.assertValueEqual(32L, count(player, charcoal), "Expansion purchased half stack");
+		helper.assertValueEqual(121L, count(player, ModItems.COIN), "Expansion purchase coins");
+		helper.assertValueEqual(32L, count(player, observer), "Expansion purchased half stack");
 		menu.clicked(GuiLayout.DETAIL_SELL_ONE, 0, ContainerInput.PICKUP, player);
-		helper.assertValueEqual(126L, count(player, ModItems.COIN), "Expansion sale coins");
-		helper.assertValueEqual(0L, count(player, charcoal), "Expansion sold half stack");
+		helper.assertValueEqual(124L, count(player, ModItems.COIN), "Expansion sale coins");
+		helper.assertValueEqual(0L, count(player, observer), "Expansion sold half stack");
 		StallState after = state.stall(StallType.MINER).orElseThrow();
 		helper.assertValueEqual(32L, after.stock(PRODUCT_ID), "Expansion round-trip stock");
-		helper.assertValueEqual(initialPrincipal + 2, after.principal(), "Expansion round-trip principal");
+		helper.assertValueEqual(initialPrincipal + 4, after.principal(), "Expansion round-trip principal");
 		helper.assertValueEqual(initialRevision + 2, after.revision(), "Expansion round-trip revision");
 		helper.assertValueEqual(ledgerBefore, state.ledgerSnapshot(), "Expansion trades changed fixed ledger");
 		helper.assertValueEqual(2L,
 			state.tradeLog().stream().filter(entry -> entry.productId().equals(PRODUCT_ID)).count(),
 			"Expansion real trade journal entries");
-		SurvivalMarketMod.LOGGER.info("Real expansion trade and save passed: buyHalfStack=3, sellHalfStack=1");
+		SurvivalMarketMod.LOGGER.info("Real expansion trade and save passed: observerBuyHalfStack=7, observerSellHalfStack=3");
 		helper.succeed();
 	}
 

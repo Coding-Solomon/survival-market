@@ -21,17 +21,17 @@ final class ProductDataPackTest {
 	);
 
 	@Test
-	void realExpansionMergesTo197ProductsWithoutChangingBase() throws Exception {
+	void realExpansionMergesTo553ProductsWithoutChangingBase() throws Exception {
 		ProductCatalog base = base();
 		ProductCatalog merged = merge(base, expansion().toString());
 		assertEquals(125, base.size());
-		assertEquals(197, merged.size());
+		assertEquals(553, merged.size());
 		assertTrue(merged.existingWorldStartEmpty());
 		assertTrue(merged.find("expansion_minecraft_charcoal").isPresent());
 		Map<StallType, Long> added = expansionProducts(merged).stream()
 			.collect(Collectors.groupingBy(ProductDefinition::stallType, Collectors.counting()));
-		assertEquals(24, added.get(StallType.MINER));
-		assertEquals(24, added.get(StallType.QUARRY));
+		assertEquals(74, added.get(StallType.MINER));
+		assertEquals(330, added.get(StallType.QUARRY));
 		assertEquals(20, added.get(StallType.PASTURE));
 		assertEquals(4, added.get(StallType.DIAMOND_CRAFTER));
 	}
@@ -47,6 +47,32 @@ final class ProductDataPackTest {
 		assertEquals(8, prices.buyPrice(diamond, 64).orElseThrow());
 		assertEquals(9, prices.buyPrice(diamond, 32).orElseThrow());
 		assertEquals(4, prices.sellPrice(diamond, 0).orElseThrow());
+	}
+
+	@Test
+	void redstoneDyedAndDecorativeFamiliesAreCompleteAndNavigable() throws Exception {
+		ProductCatalog merged = merge(base(), expansion().toString());
+		for (String color : java.util.List.of(
+			"white", "light_gray", "gray", "black", "brown", "red", "orange", "yellow",
+			"lime", "green", "cyan", "light_blue", "blue", "purple", "magenta", "pink"
+		)) {
+			for (String suffix : java.util.List.of(
+				"wool", "carpet", "terracotta", "glazed_terracotta",
+				"concrete", "concrete_powder", "stained_glass", "stained_glass_pane"
+			)) {
+				assertTrue(merged.find("expansion_minecraft_" + color + "_" + suffix).isPresent());
+			}
+		}
+		for (String item : java.util.List.of(
+			"observer", "repeater", "comparator", "hopper", "crafter",
+			"stone_brick_stairs", "smooth_quartz_slab", "prismarine_bricks", "oxidized_cut_copper"
+		)) {
+			assertTrue(merged.find("expansion_minecraft_" + item).isPresent(), item);
+		}
+		for (StallType stall : StallType.values()) {
+			assertTrue(merged.visibleCategories(merged.forStall(stall)).size()
+				<= dev.shlomo.survivalmarket.gui.GuiLayout.CATEGORY_SLOTS.size());
+		}
 	}
 
 	@Test

@@ -43,6 +43,14 @@ public final class ExplorationGameTests {
 		MarketState state = MarketStateStore.get(helper.getLevel().getServer());
 		var before = state.ledgerSnapshot();
 		ServerPlayer player = helper.makeMockServerPlayerInLevel();
+		if (state.generation(expected.generationId()).isPresent()) {
+			ExplorationLootService.onUseContainer(player, helper.getLevel(), absolute);
+			helper.assertValueEqual(0L, countCoins(chest), "Previously rolled chest issued coins again");
+			helper.assertValueEqual(before, state.ledgerSnapshot(), "Previously rolled chest changed the ledger");
+			SurvivalMarketMod.LOGGER.info("Natural overworld chest cross-process duplicate prevention passed");
+			helper.succeed();
+			return;
+		}
 
 		ExplorationLootService.onUseContainer(player, helper.getLevel(), absolute);
 

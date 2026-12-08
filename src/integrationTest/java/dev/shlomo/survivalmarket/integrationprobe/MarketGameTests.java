@@ -38,9 +38,9 @@ public final class MarketGameTests {
 		var boardState = ModBlocks.TRADING_BOARD.defaultBlockState();
 		helper.assertTrue(boardState.requiresCorrectToolForDrops(), "Trading board must require the correct tool for drops");
 		helper.assertTrue(boardState.is(BlockTags.MINEABLE_WITH_AXE), "Trading board must be mineable with an axe");
-		helper.assertValueEqual(197, MarketRuntime.catalog().catalog().size(), "Bundled plus data-pack product count");
-		helper.assertValueEqual(38, MarketRuntime.catalog().catalog().forStall(StallType.MINER).size(), "Expanded miner count");
-		helper.assertValueEqual(34, MarketRuntime.catalog().catalog().forStall(StallType.QUARRY).size(), "Expanded quarry count");
+		helper.assertValueEqual(553, MarketRuntime.catalog().catalog().size(), "Bundled plus data-pack product count");
+		helper.assertValueEqual(88, MarketRuntime.catalog().catalog().forStall(StallType.MINER).size(), "Expanded miner count");
+		helper.assertValueEqual(340, MarketRuntime.catalog().catalog().forStall(StallType.QUARRY).size(), "Expanded quarry count");
 		helper.assertTrue(MarketRuntime.verifyIntegrationCatalog().missingItems().isEmpty(),
 			"Every loaded integration item in the expanded catalog must exist");
 		var loggerProducts = MarketRuntime.catalog().catalog().forStall(StallType.LOGGER);

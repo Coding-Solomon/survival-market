@@ -459,7 +459,7 @@ public final class ClientProbeMod implements ClientModInitializer {
 		require(current.tea() == 0, "Purchased tea was not sold back");
 		require(current.ledgerInitial() == 928 && current.ledgerGenerated() == initialGenerated
 			&& current.ledgerDestroyed() == 0, "Fixed world coin ledger changed during client trade");
-		require(current.restocks() == 192, "Expected 192 persisted restock schedules, got " + current.restocks());
+		require(current.restocks() == 548, "Expected 548 persisted restock schedules, got " + current.restocks());
 	}
 
 	private static void require(boolean condition, String message) {
