@@ -16,7 +16,9 @@ import dev.shlomo.survivalmarket.trade.TradeJournalEntry;
 import java.util.List;
 import net.fabricmc.fabric.api.gametest.v1.GameTest;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.network.chat.Component;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.tags.BlockTags;
@@ -38,13 +40,13 @@ public final class MarketGameTests {
 		var boardState = ModBlocks.TRADING_BOARD.defaultBlockState();
 		helper.assertTrue(boardState.requiresCorrectToolForDrops(), "Trading board must require the correct tool for drops");
 		helper.assertTrue(boardState.is(BlockTags.MINEABLE_WITH_AXE), "Trading board must be mineable with an axe");
-		helper.assertValueEqual(553, MarketRuntime.catalog().catalog().size(), "Bundled plus data-pack product count");
-		helper.assertValueEqual(88, MarketRuntime.catalog().catalog().forStall(StallType.MINER).size(), "Expanded miner count");
-		helper.assertValueEqual(340, MarketRuntime.catalog().catalog().forStall(StallType.QUARRY).size(), "Expanded quarry count");
+		helper.assertValueEqual(623, MarketRuntime.catalog().catalog().size(), "Bundled plus data-pack product count");
+		helper.assertValueEqual(92, MarketRuntime.catalog().catalog().forStall(StallType.MINER).size(), "Expanded miner count");
+		helper.assertValueEqual(364, MarketRuntime.catalog().catalog().forStall(StallType.QUARRY).size(), "Expanded quarry count");
 		helper.assertTrue(MarketRuntime.verifyIntegrationCatalog().missingItems().isEmpty(),
 			"Every loaded integration item in the expanded catalog must exist");
 		var loggerProducts = MarketRuntime.catalog().catalog().forStall(StallType.LOGGER);
-		helper.assertValueEqual(12, loggerProducts.size(), "Logger product count");
+		helper.assertValueEqual(48, loggerProducts.size(), "Logger product count");
 		for (ProductDefinition logger : loggerProducts) {
 			helper.assertValueEqual(64, logger.tradeUnit(), "Logger trade unit");
 			helper.assertValueEqual(64L,
@@ -136,6 +138,106 @@ public final class MarketGameTests {
 			state.stall(StallType.PASTURE).orElseThrow().principal()
 		);
 		helper.succeed();
+	}
+
+	@GameTest(maxTicks = 100)
+	public void realSearchCommandFindsAndOpensTheCorrectStallProduct(GameTestHelper helper) {
+		BlockPos relativeBoard = new BlockPos(1, 1, 1);
+		helper.setBlock(relativeBoard, ModBlocks.TRADING_BOARD);
+		ServerPlayer player = helper.makeMockServerPlayerInLevel();
+		BlockPos absoluteBoard = helper.absolutePos(relativeBoard);
+		player.teleportTo(absoluteBoard.getX() + 0.5, absoluteBoard.getY() + 1.0, absoluteBoard.getZ() + 2.5);
+
+		helper.getLevel().getServer().getCommands().performPrefixedCommand(
+			player.createCommandSourceStack(), "market search 侦测器"
+		);
+		helper.assertTrue(player.containerMenu instanceof MarketMenu, "Search command did not open a real menu");
+		MarketMenu menu = (MarketMenu) player.containerMenu;
+		int observerSlot = findProductSlot(menu, net.minecraft.world.item.Items.OBSERVER);
+		helper.assertTrue(observerSlot >= 0, "Chinese search did not find the observer");
+		menu.clicked(observerSlot, 0, ContainerInput.PICKUP, player);
+		helper.assertTrue(menu.getSlot(GuiLayout.DETAIL_PRODUCT).getItem().is(net.minecraft.world.item.Items.OBSERVER),
+			"Search result did not open observer details");
+		helper.assertTrue(menu.getSlot(GuiLayout.DETAIL_BUY_ONE).getItem().is(net.minecraft.world.item.Items.OBSERVER),
+			"Search result did not retain the miner trade buttons");
+
+		menu.clicked(GuiLayout.PREVIOUS, 0, ContainerInput.PICKUP, player);
+		helper.assertTrue(findProductSlot(menu, net.minecraft.world.item.Items.OBSERVER) >= 0,
+			"Returning from details lost the search results");
+		menu.clicked(GuiLayout.SECONDARY_BACK, 0, ContainerInput.PICKUP, player);
+		helper.assertTrue(menu.getSlot(GuiLayout.BOARD_STALL_SLOTS.getFirst()).getItem().is(net.minecraft.world.item.Items.DIAMOND_PICKAXE),
+			"Leaving search did not return to the board");
+
+		helper.getLevel().getServer().getCommands().performPrefixedCommand(
+			player.createCommandSourceStack(), "market search MINECRAFT:OBSERVER"
+		);
+		helper.assertTrue(player.containerMenu instanceof MarketMenu, "Item ID search did not reopen the menu");
+		menu = (MarketMenu) player.containerMenu;
+		helper.assertTrue(findProductSlot(menu, net.minecraft.world.item.Items.OBSERVER) >= 0,
+			"Case-insensitive item ID search failed");
+		helper.getLevel().getServer().getCommands().performPrefixedCommand(
+			player.createCommandSourceStack(), "market search 绝对不存在的商品"
+		);
+		helper.assertTrue(player.containerMenu instanceof MarketMenu, "Empty search results should remain readable");
+		helper.assertTrue(((MarketMenu) player.containerMenu).getSlot(GuiLayout.DETAIL_PRODUCT).getItem()
+			.is(net.minecraft.world.item.Items.BARRIER), "Unknown search did not show its empty state");
+		SurvivalMarketMod.LOGGER.info("Real market search command and result navigation passed");
+		helper.succeed();
+	}
+
+	@GameTest(maxTicks = 100)
+	public void menuExplainsStockCapAndMissingPlayerResources(GameTestHelper helper) {
+		MarketState state = MarketStateStore.get(helper.getLevel().getServer());
+		ProductDefinition product = MarketRuntime.catalog().catalog()
+			.find("expansion_twilightforest_liveroot_block").orElseThrow();
+		StallState stall = state.stall(StallType.MINER).orElseThrow();
+		state.setStallStock(StallType.MINER, stall.revision(), product.productId(), product.stopBuyingStock());
+		BlockPos relativeBoard = new BlockPos(1, 1, 1);
+		helper.setBlock(relativeBoard, ModBlocks.TRADING_BOARD);
+		ServerPlayer player = helper.makeMockServerPlayerInLevel();
+		BlockPos absoluteBoard = helper.absolutePos(relativeBoard);
+		player.teleportTo(absoluteBoard.getX() + 0.5, absoluteBoard.getY() + 1.0, absoluteBoard.getZ() + 2.5);
+		helper.getLevel().getServer().getCommands().performPrefixedCommand(
+			player.createCommandSourceStack(), "market search 活根块"
+		);
+		MarketMenu menu = (MarketMenu) player.containerMenu;
+		Item liverootBlock = BuiltInRegistries.ITEM.getOptional(product.itemId()).orElseThrow();
+		int slot = findProductSlot(menu, liverootBlock);
+		helper.assertTrue(slot >= 0, "Stock-cap probe product was not searchable");
+		helper.assertTrue(lore(menu.getSlot(slot).getItem()).contains("暂停收购：库存 56 / 收购上限 56"),
+			"Stock-cap reason was not shown directly on the product");
+		menu.clicked(slot, 0, ContainerInput.PICKUP, player);
+		helper.assertTrue(lore(menu.getSlot(GuiLayout.DETAIL_PRODUCT).getItem())
+			.contains("暂停收购：库存 56 / 收购上限 56"), "Stock-cap reason missing from details");
+
+		stall = state.stall(StallType.MINER).orElseThrow();
+		state.setStallStock(StallType.MINER, stall.revision(), product.productId(), 32);
+		helper.getLevel().getServer().getCommands().performPrefixedCommand(
+			player.createCommandSourceStack(), "market search 活根块"
+		);
+		menu = (MarketMenu) player.containerMenu;
+		slot = findProductSlot(menu, liverootBlock);
+		menu.clicked(slot, 0, ContainerInput.PICKUP, player);
+		String detail = lore(menu.getSlot(GuiLayout.DETAIL_PRODUCT).getItem());
+		helper.assertTrue(detail.contains("金币不足：当前 0 / 单次需要 9"), "Missing coin explanation: " + detail);
+
+		stall = state.stall(StallType.MINER).orElseThrow();
+		state.setStallStock(StallType.MINER, stall.revision(), product.productId(), 0);
+		helper.getLevel().getServer().getCommands().performPrefixedCommand(
+			player.createCommandSourceStack(), "market search 活根块"
+		);
+		menu = (MarketMenu) player.containerMenu;
+		slot = findProductSlot(menu, liverootBlock);
+		menu.clicked(slot, 0, ContainerInput.PICKUP, player);
+		detail = lore(menu.getSlot(GuiLayout.DETAIL_PRODUCT).getItem());
+		helper.assertTrue(detail.contains("物品不足：当前 0 / 单次需要 32"), "Missing item explanation: " + detail);
+		SurvivalMarketMod.LOGGER.info("Specific stock-cap, coin and item explanations passed");
+		helper.succeed();
+	}
+
+	private static String lore(ItemStack stack) {
+		var lore = stack.get(DataComponents.LORE);
+		return lore == null ? "" : String.join("\n", lore.lines().stream().map(Component::getString).toList());
 	}
 
 	private static int findProductSlot(MarketMenu menu, Item item) {

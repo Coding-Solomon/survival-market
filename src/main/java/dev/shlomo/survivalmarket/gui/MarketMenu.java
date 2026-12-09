@@ -13,6 +13,7 @@ import dev.shlomo.survivalmarket.trade.TradeFailure;
 import dev.shlomo.survivalmarket.trade.TradeRequest;
 import dev.shlomo.survivalmarket.trade.TradeResult;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -48,6 +49,7 @@ public final class MarketMenu extends ChestMenu {
 	private View view;
 	private String categoryId;
 	private ProductDefinition selectedProduct;
+	private String searchQuery;
 	private long detailRevision;
 	private int page;
 
@@ -59,7 +61,8 @@ public final class MarketMenu extends ChestMenu {
 		StallType stallType,
 		BlockPos sourcePosition,
 		Block sourceBlock,
-		SimpleContainer actualDisplay
+		SimpleContainer actualDisplay,
+		String searchQuery
 	) {
 		super(MenuType.GENERIC_9x6, containerId, player.getInventory(), actualDisplay, GuiLayout.ROWS);
 		this.display = actualDisplay;
@@ -69,7 +72,8 @@ public final class MarketMenu extends ChestMenu {
 		this.stallType = stallType;
 		this.sourcePosition = sourcePosition;
 		this.sourceBlock = sourceBlock;
-		this.view = stallType == null ? View.BOARD : View.CATEGORIES;
+		this.searchQuery = searchQuery;
+		this.view = searchQuery != null ? View.PRODUCTS : stallType == null ? View.BOARD : View.CATEGORIES;
 		refresh();
 	}
 
@@ -82,7 +86,21 @@ public final class MarketMenu extends ChestMenu {
 		BlockPos sourcePosition,
 		Block sourceBlock
 	) {
-		return new MarketMenu(containerId, player, marketState, catalog, stallType, sourcePosition, sourceBlock, new SimpleContainer(54));
+		return new MarketMenu(containerId, player, marketState, catalog, stallType, sourcePosition, sourceBlock,
+			new SimpleContainer(54), null);
+	}
+
+	static MarketMenu createSearch(
+		int containerId,
+		ServerPlayer player,
+		MarketState marketState,
+		GuiCatalogService catalog,
+		BlockPos sourcePosition,
+		Block sourceBlock,
+		String query
+	) {
+		return new MarketMenu(containerId, player, marketState, catalog, null, sourcePosition, sourceBlock,
+			new SimpleContainer(54), ProductSearch.normalize(query));
 	}
 
 	@Override
@@ -156,11 +174,16 @@ public final class MarketMenu extends ChestMenu {
 			this.actions.put(slot, () -> {
 				this.stallType = type;
 				this.categoryId = null;
+				this.searchQuery = null;
 				this.page = 0;
 				this.view = View.CATEGORIES;
 				refresh();
 			});
 		}
+		put(GuiLayout.SEARCH, new ItemStack(Items.COMPASS), "搜索全部商品", List.of(
+			"支持商品中文名和物品 ID", "点击后查看聊天栏中的搜索命令"
+		));
+		this.actions.put(GuiLayout.SEARCH, this::showSearchHelp);
 	}
 
 	private void showCategories() {
@@ -188,13 +211,29 @@ public final class MarketMenu extends ChestMenu {
 			this.view = View.BOARD;
 			refresh();
 		});
+		StallState stall = this.marketState.stall(this.stallType).orElse(null);
+		put(GuiLayout.DETAIL_INFO, new ItemStack(Items.LECTERN), stallName(this.stallType), List.of(
+			"本金：" + (stall == null ? "尚未初始化" : stall.principal() + " 金币"),
+			"可用商品：" + visible.size() + " 种",
+			"将鼠标移到商品上可查看库存、价格与补货时间"
+		));
+		put(GuiLayout.SEARCH, new ItemStack(Items.COMPASS), "搜索全部商品", List.of("点击后查看聊天栏中的搜索命令"));
+		this.actions.put(GuiLayout.SEARCH, this::showSearchHelp);
 	}
 
 	private void showProducts() {
-		List<ProductDefinition> visible = this.catalog.catalog().inCategory(
-			this.catalog.visibleFor(this.player, this.stallType),
-			this.categoryId
-		);
+		List<ProductDefinition> visible;
+		if (this.searchQuery == null) {
+			visible = this.catalog.catalog().inCategory(
+				this.catalog.visibleFor(this.player, this.stallType), this.categoryId
+			);
+		} else {
+			List<ProductDefinition> allVisible = Arrays.stream(StallType.values())
+				.flatMap(type -> this.catalog.visibleFor(this.player, type).stream()).toList();
+			visible = ProductSearch.filter(allVisible, this.searchQuery);
+			put(4, new ItemStack(Items.COMPASS), "搜索：" + this.searchQuery,
+				List.of("找到 " + visible.size() + " 种商品", "覆盖全部已加载摊位"));
+		}
 		this.page = GuiLayout.clampPage(this.page, visible.size());
 		List<ProductDefinition> pageItems = GuiLayout.page(visible, this.page);
 		for (int index = 0; index < pageItems.size(); index++) {
@@ -202,13 +241,15 @@ public final class MarketMenu extends ChestMenu {
 			int slot = GuiLayout.PRODUCT_START + index;
 			put(slot, productIcon(product), product.displayName(), productLore(product, false));
 			this.actions.put(slot, () -> {
+				this.stallType = product.stallType();
 				this.selectedProduct = product;
 				this.view = View.DETAIL;
 				refresh();
 			});
 		}
 		if (visible.isEmpty()) {
-			put(GuiLayout.DETAIL_PRODUCT, new ItemStack(Items.BARRIER), "此分类暂无商品", List.of());
+			put(GuiLayout.DETAIL_PRODUCT, new ItemStack(Items.BARRIER),
+				this.searchQuery == null ? "此分类暂无商品" : "没有找到匹配商品", List.of("可以更换关键词重新搜索"));
 		}
 		navigation(visible.size());
 	}
@@ -261,6 +302,8 @@ public final class MarketMenu extends ChestMenu {
 		});
 		put(GuiLayout.SECONDARY_BACK, new ItemStack(Items.PAPER), "返回分类", List.of());
 		this.actions.put(GuiLayout.SECONDARY_BACK, () -> {
+			this.searchQuery = null;
+			this.selectedProduct = null;
 			this.view = View.CATEGORIES;
 			refresh();
 		});
@@ -304,26 +347,34 @@ public final class MarketMenu extends ChestMenu {
 		this.player.sendOverlayMessage(Component.literal(text));
 	}
 
-	private static String failureMessage(TradeFailure failure, TradeDirection direction) {
+	private String failureMessage(TradeFailure failure, TradeDirection direction) {
+		int unit = this.selectedProduct == null ? 0 : this.selectedProduct.tradeUnit();
 		return switch (failure) {
 			case INVALID_AMOUNT -> "交易数量无效";
 			case PRODUCT_MISMATCH -> "商品信息不匹配，交易未执行";
 			case STALL_NOT_INITIALIZED -> "摊位尚未初始化";
 			case REVISION_CONFLICT -> "库存或本金已变化，请根据新报价重新点击";
 			case DIRECTION_NOT_ALLOWED -> "此商品不允许该方向的交易";
-			case OUT_OF_STOCK -> "摊位缺货";
-			case STOCK_FULL -> "摊位已暂停收购";
+			case OUT_OF_STOCK -> "库存不足：一次交易至少需要 " + unit + " 个，请等待补货";
+			case STOCK_FULL -> "暂停收购：库存已达到 "
+				+ (this.selectedProduct == null ? 0 : this.selectedProduct.stopBuyingStock()) + " 个上限";
 			case PRICE_UNAVAILABLE -> "当前没有可用报价";
 			case PRICE_OVERFLOW -> "报价超出可处理范围，交易未执行";
 			case INSUFFICIENT_COINS -> direction == TradeDirection.BUY_FROM_STALL
 				? "金币不足" : "背包没有足够的金币存放空间";
-			case INSUFFICIENT_ITEMS -> "背包中的对应物品不足";
+			case INSUFFICIENT_ITEMS -> "物品不足：一次出售需要 " + unit + " 个对应物品";
 			case INSUFFICIENT_ITEM_SPACE -> "背包空间不足";
-			case INSUFFICIENT_PRINCIPAL -> "摊位本金不足，暂时无法收购";
+			case INSUFFICIENT_PRINCIPAL -> "摊位本金不足：请先向该摊位购买商品，让金币回流";
 			case TRADING_FROZEN -> "交易已因安全检查暂停";
 			case TRANSACTION_FAILED -> "交易未执行，请稍后重试";
 			case NONE -> "交易未执行";
 		};
+	}
+
+	private void showSearchHelp() {
+		this.player.closeContainer();
+		this.player.sendSystemMessage(Component.literal("商品搜索：按 T 打开聊天栏，输入 /market search 关键词"));
+		this.player.sendSystemMessage(Component.literal("例如：/market search 侦测器；也可以输入 minecraft:observer"));
 	}
 
 	private void navigation(int itemCount) {
@@ -335,11 +386,21 @@ public final class MarketMenu extends ChestMenu {
 				refresh();
 			});
 		}
-		put(GuiLayout.SECONDARY_BACK, new ItemStack(Items.PAPER), "返回分类", List.of());
+		put(GuiLayout.SECONDARY_BACK, new ItemStack(Items.PAPER),
+			this.searchQuery == null ? "返回分类" : "返回交易板", List.of());
 		this.actions.put(GuiLayout.SECONDARY_BACK, () -> {
-			this.view = View.CATEGORIES;
+			if (this.searchQuery != null) {
+				this.searchQuery = null;
+				this.stallType = null;
+				this.selectedProduct = null;
+				this.view = View.BOARD;
+			} else {
+				this.view = View.CATEGORIES;
+			}
 			refresh();
 		});
+		put(GuiLayout.SEARCH, new ItemStack(Items.COMPASS), "重新搜索", List.of("点击后查看聊天栏中的搜索命令"));
+		this.actions.put(GuiLayout.SEARCH, this::showSearchHelp);
 		if (this.page + 1 < pages) {
 			put(GuiLayout.NEXT, new ItemStack(Items.ARROW), "下一页", List.of("当前 " + (this.page + 1) + " / " + pages));
 			this.actions.put(GuiLayout.NEXT, () -> {
@@ -350,31 +411,78 @@ public final class MarketMenu extends ChestMenu {
 	}
 
 	private List<String> productLore(ProductDefinition product, boolean detail) {
-		StallState stall = this.marketState.stall(this.stallType).orElse(null);
+		StallState stall = this.marketState.stall(product.stallType()).orElse(null);
 		long stock = stall == null ? 0 : stall.stock(product.productId());
 		OptionalInt buy = this.prices.buyPrice(product, stock);
 		OptionalInt sell = this.prices.sellPrice(product, stock);
 		List<String> lines = new ArrayList<>();
+		if (this.searchQuery != null && !detail) {
+			lines.add("所属摊位：" + stallName(product.stallType()));
+		}
 		lines.add("库存：" + stock + " / " + product.maximumStock());
-		String priceUnit = this.stallType == StallType.LOGGER ? " / 组（64 个）"
+		String priceUnit = product.stallType() == StallType.LOGGER ? " / 组（64 个）"
 			: product.tradeUnit() == 32 ? " / 半组（32 个）" : "";
-		lines.add(buy.isPresent() ? "购买价格：" + buy.getAsInt() + " 金币" + priceUnit : "当前不可购买");
-		lines.add(sell.isPresent() ? "出售价格：" + sell.getAsInt() + " 金币" + priceUnit
-			: product.allowPlayerSell() && !product.cookedOrMeal() ? "当前暂停收购" : "摊位不收购");
+		if (buy.isPresent()) {
+			lines.add("购买价格：" + buy.getAsInt() + " 金币" + priceUnit);
+			if (detail && stock < product.tradeUnit()) {
+				lines.add("库存不足一次成交：至少需要 " + product.tradeUnit() + " 个");
+			}
+			if (detail && countPlayerItem(ModItems.COIN) < buy.getAsInt()) {
+				lines.add("金币不足：当前 " + countPlayerItem(ModItems.COIN) + " / 单次需要 " + buy.getAsInt());
+			}
+		} else if (product.progressionMaterial()) {
+			lines.add("首领材料：只收购，不出售");
+		} else if (!product.allowPlayerBuy()) {
+			lines.add("摊位不出售此商品");
+		} else if (stock < product.tradeUnit()) {
+			lines.add("当前不可购买：库存不足 " + product.tradeUnit() + " 个");
+		} else {
+			lines.add("当前不可购买：没有可用买价");
+		}
+		if (sell.isPresent()) {
+			lines.add("出售价格：" + sell.getAsInt() + " 金币" + priceUnit);
+			if (detail && stall != null && stall.principal() < sell.getAsInt()) {
+				lines.add("本金不足：当前 " + stall.principal() + " / 单次需要 " + sell.getAsInt());
+			}
+			if (detail && countPlayerItem(productItem(product)) < product.tradeUnit()) {
+				lines.add("物品不足：当前 " + countPlayerItem(productItem(product))
+					+ " / 单次需要 " + product.tradeUnit());
+			}
+		} else if (product.cookedOrMeal()) {
+			lines.add("熟食与料理：只出售，不回购");
+		} else if (!product.allowPlayerSell()) {
+			lines.add("摊位不收购此商品");
+		} else if (stock + product.tradeUnit() > product.stopBuyingStock()) {
+			lines.add("暂停收购：库存 " + stock + " / 收购上限 " + product.stopBuyingStock());
+		} else {
+			lines.add("暂停收购：没有可用收购价");
+		}
 		if (detail && product.tradeUnit() == 32) {
 			lines.add("成交数量：半组 32 个或一组 64 个");
 		}
-		if (product.progressionMaterial()) {
-			lines.add("首领材料：只收购，不出售");
-		}
-		if (detail && product.restock().enabled()) {
-			this.marketState.restock(product.productId()).ifPresent(restock -> {
+		if (product.restock().enabled()) {
+			this.marketState.restock(product.productId()).ifPresentOrElse(restock -> {
 				long remainingTicks = Math.max(0, restock.nextRestockGameTime() - this.player.level().getGameTime());
 				lines.add("下次补货检查：约 " + (remainingTicks / 20 + (remainingTicks % 20 == 0 ? 0 : 1)) + " 秒");
-			});
+			}, () -> lines.add("补货：等待调度"));
 		}
 		lines.add(detail ? "商品 ID：" + product.productId() : "点击查看详情与交易按钮");
 		return lines;
+	}
+
+	private Item productItem(ProductDefinition product) {
+		return BuiltInRegistries.ITEM.getOptional(product.itemId()).orElse(Items.BARRIER);
+	}
+
+	private long countPlayerItem(Item item) {
+		long count = 0;
+		for (int slot = 0; slot < this.player.getInventory().getContainerSize(); slot++) {
+			ItemStack stack = this.player.getInventory().getItem(slot);
+			if (stack.is(item)) {
+				count += stack.getCount();
+			}
+		}
+		return count;
 	}
 
 	private ItemStack productIcon(ProductDefinition product) {

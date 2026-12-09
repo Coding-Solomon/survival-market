@@ -58,6 +58,8 @@ with zipfile.ZipFile(JAR) as archive:
         "dev/shlomo/survivalmarket/gui/GuiCatalogService.class",
         "dev/shlomo/survivalmarket/gui/MarketMenu.class",
         "dev/shlomo/survivalmarket/gui/MarketMenus.class",
+        "dev/shlomo/survivalmarket/gui/MarketCommands.class",
+        "dev/shlomo/survivalmarket/gui/ProductSearch.class",
         "dev/shlomo/survivalmarket/progression/UnlockService.class",
         "dev/shlomo/survivalmarket/trade/TradeService.class",
         "dev/shlomo/survivalmarket/trade/TradeQuote.class",

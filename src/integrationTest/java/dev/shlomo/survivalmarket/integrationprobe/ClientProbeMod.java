@@ -2,6 +2,8 @@ package dev.shlomo.survivalmarket.integrationprobe;
 
 import dev.shlomo.survivalmarket.MarketRuntime;
 import dev.shlomo.survivalmarket.SurvivalMarketMod;
+import dev.shlomo.survivalmarket.exploration.ExplorationLootPlanner;
+import dev.shlomo.survivalmarket.exploration.ExplorationLootService;
 import dev.shlomo.survivalmarket.gui.GuiLayout;
 import dev.shlomo.survivalmarket.gui.MarketMenu;
 import dev.shlomo.survivalmarket.gui.MarketMenus;
@@ -28,11 +30,18 @@ import net.minecraft.client.input.MouseButtonInfo;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.RandomizableContainer;
 import net.minecraft.world.inventory.ChestMenu;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.storage.loot.LootTable;
 
 /** Isolated real-client rendering and Screen mouse-event regression. Never shipped in the main JAR. */
 public final class ClientProbeMod implements ClientModInitializer {
@@ -58,6 +67,7 @@ public final class ClientProbeMod implements ClientModInitializer {
 	private volatile Throwable serverFailure;
 	private File screenshotFile;
 	private String screenshotName;
+	private String twilightMode;
 	private int screenshotRequestTick;
 	private boolean finished;
 
@@ -139,6 +149,10 @@ public final class ClientProbeMod implements ClientModInitializer {
 				BlockPos boardPos = player.blockPosition().relative(Direction.NORTH, 2);
 				server.overworld().setBlock(boardPos, ModBlocks.TRADING_BOARD.defaultBlockState(), 3);
 				player.teleportTo(boardPos.getX() + 0.5, boardPos.getY() + 1.0, boardPos.getZ() + 2.5);
+				require(MarketMenus.openSearch(player, "侦测器"), "Real client world rejected the search command target");
+				require(player.containerMenu instanceof MarketMenu, "Real client world did not create the search menu");
+				verifyTwilightLoot(server, player, state, this.initialJournal == 6);
+				this.initialGenerated = state.ledgerSnapshot().generatedTotal();
 				if (this.initialJournal == 4) {
 					player.getInventory().setItem(9, new ItemStack(ModItems.COIN, 64));
 				}
@@ -340,6 +354,83 @@ public final class ClientProbeMod implements ClientModInitializer {
 		});
 	}
 
+	private void verifyTwilightLoot(
+		net.minecraft.server.MinecraftServer server, ServerPlayer player, MarketState state, boolean reload
+	) {
+		ServerLevel twilight = server.getLevel(ResourceKey.create(
+			Registries.DIMENSION, Identifier.parse("twilightforest:twilight_forest")
+		));
+		require(twilight != null, "The real client world has no Twilight Forest dimension");
+		BlockPos position = new BlockPos(player.blockPosition().getX(), 80, player.blockPosition().getZ());
+		twilight.getChunkAt(position);
+		twilight.setBlock(position, Blocks.CHEST.defaultBlockState(), 3);
+		RandomizableContainer chest = (RandomizableContainer) twilight.getBlockEntity(position);
+		chest.clearContent();
+		ResourceKey<LootTable> table = ResourceKey.create(
+			Registries.LOOT_TABLE, Identifier.parse("twilightforest:chests/hill_1")
+		);
+		long lootSeed = -1;
+		ExplorationLootPlanner.LootPlan expected = null;
+		for (long candidate = 0; candidate < 1000; candidate++) {
+			var plan = ExplorationLootPlanner.plan(
+				"twilightforest:twilight_forest", table.identifier().toString(), position,
+				twilight.getSeed(), candidate, state.ledgerSnapshot().pendingGeneration()
+			);
+			if (plan.amount() > 0) {
+				lootSeed = candidate;
+				expected = plan;
+				break;
+			}
+		}
+		require(expected != null, "No positive Twilight loot seed was found");
+		chest.setLootTable(table, lootSeed);
+		var before = state.ledgerSnapshot();
+		if (reload) {
+			require(state.generation(expected.generationId()).isPresent(),
+				"Reloaded world lost the Twilight chest generation record");
+			ExplorationLootService.onUseContainer(player, twilight, position);
+			require(countCoins(chest) == 0, "Reloaded Twilight chest duplicated coins");
+			require(state.ledgerSnapshot().equals(before), "Reloaded Twilight chest changed the coin ledger");
+			this.twilightMode = "duplicate-blocked";
+		} else {
+			require(state.generation(expected.generationId()).isEmpty(),
+				"First client run unexpectedly reused a Twilight generation record");
+			ExplorationLootService.onUseContainer(player, twilight, position);
+			require(expected.amount() >= 1 && expected.amount() <= 2, "Twilight reward escaped its 1-2 range");
+			require(countCoins(chest) == expected.amount(), "Twilight original loot overwrote or lost the coins");
+			require(chest.getLootTable() == null, "Twilight original loot table was not unpacked");
+			require(hasOriginalLoot(chest), "Twilight chest contains coins but no original loot");
+			require(state.ledgerSnapshot().generatedTotal() == before.generatedTotal() + expected.amount(),
+				"Twilight chest issued an incorrect ledger amount");
+			require(state.ledgerSnapshot().pendingGeneration() == before.pendingGeneration() - expected.amount(),
+				"Twilight chest did not consume the existing exploration budget");
+			this.twilightMode = "issued";
+		}
+		SurvivalMarketMod.LOGGER.info("Real client Twilight chest passed: mode={}, coins={}",
+			this.twilightMode, expected.amount());
+	}
+
+	private static long countCoins(RandomizableContainer container) {
+		long count = 0;
+		for (int slot = 0; slot < container.getContainerSize(); slot++) {
+			ItemStack stack = container.getItem(slot);
+			if (stack.is(ModItems.COIN)) {
+				count += stack.getCount();
+			}
+		}
+		return count;
+	}
+
+	private static boolean hasOriginalLoot(RandomizableContainer container) {
+		for (int slot = 0; slot < container.getContainerSize(); slot++) {
+			ItemStack stack = container.getItem(slot);
+			if (!stack.isEmpty() && !stack.is(ModItems.COIN)) {
+				return true;
+			}
+		}
+		return false;
+	}
+
 	private void click(int slotIndex) {
 		ContainerScreen screen = marketScreen();
 		Slot slot = screen.getMenu().getSlot(slotIndex);
@@ -387,7 +478,9 @@ public final class ClientProbeMod implements ClientModInitializer {
 		require(this.screenshots.size() >= 3, "Not enough real client screenshots were saved");
 		String mode = this.initialJournal == 6 ? "reload" : "first";
 		require(this.finalSnapshot != null, "Final server snapshot is missing");
-		String result = "status=PASS\nmode=" + mode + "\ninitialJournal=" + this.initialJournal
+		require(this.twilightMode != null, "Twilight loot verification did not run");
+		String result = "status=PASS\nmode=" + mode + "\ntwilightMode=" + this.twilightMode
+			+ "\ninitialJournal=" + this.initialJournal
 			+ "\nfinalJournal=" + this.finalSnapshot.journal() + "\nstock=" + this.finalSnapshot.stock()
 			+ "\nprincipal=" + this.finalSnapshot.principal() + "\nplayerCoins=" + this.finalSnapshot.coins()
 			+ "\nplayerTea=" + this.finalSnapshot.tea() + "\nledgerInitial=" + this.finalSnapshot.ledgerInitial()
@@ -459,7 +552,7 @@ public final class ClientProbeMod implements ClientModInitializer {
 		require(current.tea() == 0, "Purchased tea was not sold back");
 		require(current.ledgerInitial() == 928 && current.ledgerGenerated() == initialGenerated
 			&& current.ledgerDestroyed() == 0, "Fixed world coin ledger changed during client trade");
-		require(current.restocks() == 548, "Expected 548 persisted restock schedules, got " + current.restocks());
+		require(current.restocks() == 618, "Expected 618 persisted restock schedules, got " + current.restocks());
 	}
 
 	private static void require(boolean condition, String message) {

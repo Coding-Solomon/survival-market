@@ -29,19 +29,19 @@ public final class ReloadGameTests {
 		helper.assertTrue(!invalid.equals(original), "Could not construct invalid reload fixture");
 		try {
 			server.getCommands().performPrefixedCommand(server.createCommandSourceStack(), "reload");
-			helper.assertValueEqual(553, MarketRuntime.catalog().catalog().size(), "Valid /reload catalog size");
+			helper.assertValueEqual(623, MarketRuntime.catalog().catalog().size(), "Valid /reload catalog size");
 			helper.assertTrue(server.getPlayerList().getPlayers().stream()
 				.noneMatch(player -> player.containerMenu instanceof MarketMenu), "Reload must close stale market menus");
 
 			Files.writeString(catalog, invalid, StandardCharsets.UTF_8);
 			server.getCommands().performPrefixedCommand(server.createCommandSourceStack(), "reload");
-			helper.assertValueEqual(553, MarketRuntime.catalog().catalog().size(), "Invalid /reload must keep previous catalog");
+			helper.assertValueEqual(623, MarketRuntime.catalog().catalog().size(), "Invalid /reload must keep previous catalog");
 			helper.assertTrue(MarketRuntime.catalog().catalog().find("expansion_minecraft_charcoal").isPresent(),
 				"Invalid /reload removed a previously valid product");
 
 			Files.writeString(catalog, original, StandardCharsets.UTF_8);
 			server.getCommands().performPrefixedCommand(server.createCommandSourceStack(), "reload");
-			helper.assertValueEqual(553, MarketRuntime.catalog().catalog().size(), "Restored /reload catalog size");
+			helper.assertValueEqual(623, MarketRuntime.catalog().catalog().size(), "Restored /reload catalog size");
 
 			var state = MarketStateStore.get(server);
 			long savedStock = state.stall(StallType.MINER).orElseThrow().stock("expansion_minecraft_charcoal");
@@ -56,7 +56,7 @@ public final class ReloadGameTests {
 			server.getCommands().performPrefixedCommand(
 				server.createCommandSourceStack(), "datapack enable \"file/survival-market-expansion\""
 			);
-			helper.assertValueEqual(553, MarketRuntime.catalog().catalog().size(), "Re-enabled data-pack catalog size");
+			helper.assertValueEqual(623, MarketRuntime.catalog().catalog().size(), "Re-enabled data-pack catalog size");
 			helper.assertValueEqual(savedStock,
 				state.stall(StallType.MINER).orElseThrow().stock("expansion_minecraft_charcoal"),
 				"Re-enabled data-pack must restore the same saved stock");

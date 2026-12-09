@@ -35,12 +35,15 @@ final class ExplorationLootPlannerTest {
 		assertEventuallyAmountInRange("minecraft:the_nether", "minecraft:chests/nether_bridge", 2, 4);
 		assertEventuallyAmountInRange("minecraft:the_end", "minecraft:chests/end_city_treasure", 3, 6);
 		assertEventuallyAmountInRange("minecraft:the_nether", ExplorationLootPlanner.UNDERTAKER_TABLE, 2, 5);
+		assertEventuallyAmountInRange(
+			"twilightforest:twilight_forest", "twilightforest:chests/hill_1", 1, 2
+		);
 	}
 
 	@Test
 	void unsupportedDimensionsAndExhaustedBudgetsNeverIssueCoins() {
 		assertEquals(0, ExplorationLootPlanner.plan(
-			"twilightforest:twilight_forest", "minecraft:chests/simple_dungeon", POSITION, 1, 2, 288
+			"example:unsupported_dimension", "minecraft:chests/simple_dungeon", POSITION, 1, 2, 288
 		).amount());
 		assertEquals(0, ExplorationLootPlanner.plan(
 			"minecraft:overworld", "minecraft:chests/simple_dungeon", POSITION, 1, 2, 0

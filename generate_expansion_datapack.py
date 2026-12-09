@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent
 PACK = ROOT / "datapacks" / "survival-market-expansion"
 CATALOG = PACK / "data" / "survivalmarket" / "market" / "products" / "expansion.json"
 BASE_FILE = ROOT / "src" / "main" / "resources" / "data" / "survivalmarket" / "market" / "integration-products.json"
-VERSION = "0.14.0"
+VERSION = "0.15.0"
 
 MINER = [
     ("charcoal", "木炭", 2), ("flint", "燧石", 2),
@@ -57,6 +57,57 @@ ARMOR = [
     ("diamond_chestplate", "钻石胸甲", 14, 20),
     ("diamond_leggings", "钻石护腿", 12, 18),
     ("diamond_boots", "钻石靴子", 10, 15),
+]
+
+TWILIGHT_LOGS = []
+for prefix, label, sapling in [
+    ("twilight_oak", "暮色橡木", "twilight_oak_sapling"),
+    ("canopy", "苍穹木", "canopy_sapling"),
+    ("dark", "黑木", "darkwood_sapling"),
+    ("mangrove", "暮色红树", "mangrove_sapling"),
+    ("time", "时光木", "time_sapling"),
+    ("transformation", "变化木", "transformation_sapling"),
+    ("mining", "矿石木", "mining_sapling"),
+    ("sorting", "分类木", "sorting_sapling"),
+]:
+    TWILIGHT_LOGS.extend([
+        (f"{prefix}_planks", f"{label}木板"),
+        (sapling, f"{label}树苗"),
+        (f"{prefix}_slab", f"{label}台阶"),
+        (f"{prefix}_stairs", f"{label}楼梯"),
+    ])
+for prefix, label in [
+    ("time", "时光"), ("transformation", "变化"), ("mining", "矿石"), ("sorting", "分类"),
+]:
+    TWILIGHT_LOGS.append((f"{prefix}_log", f"{label}原木"))
+
+TWILIGHT_MINERAL = [
+    ("liveroot_block", "活根块", 8),
+    ("cracked_deadrock", "裂纹死岩", 3),
+    ("trollsteinn", "巨魔岩石", 4),
+    ("trollvidr", "巨魔藤蔓", 2),
+]
+TWILIGHT_BUILDING = [
+    ("underbrick", "地下砖", 3), ("underbrick_floor", "磨制地下砖", 4),
+    ("cracked_underbrick", "裂纹地下砖", 3), ("mossy_underbrick", "生苔地下砖", 3),
+    ("mazestone", "迷宫石", 4), ("mazestone_brick", "迷宫石砖", 4),
+    ("cracked_mazestone", "裂纹迷宫石砖", 4), ("mossy_mazestone", "生苔迷宫石砖", 4),
+    ("cut_mazestone", "雕纹迷宫石", 4), ("decorative_mazestone", "装饰迷宫石砖", 5),
+    ("mazestone_border", "迷宫石沿", 5), ("mazestone_mosaic", "迷宫镶石", 5),
+    ("aurora_block", "极光方块", 7), ("aurora_pillar", "极光柱", 7),
+    ("aurora_slab", "极光台阶", 7), ("auroralized_glass", "极光化玻璃", 8),
+    ("towerwood", "塔木木板", 4), ("cracked_towerwood", "破裂塔木木板", 4),
+    ("mossy_towerwood", "生苔塔木木板", 4), ("encased_towerwood", "封装塔木木板", 5),
+    ("giant_cobblestone", "巨型圆石", 6), ("giant_leaves", "巨型树叶", 5),
+    ("giant_log", "巨型原木", 6), ("giant_obsidian", "巨型黑曜石", 10),
+]
+TWILIGHT_FARM = [
+    ("maze_slime_ball", "迷宫黏液球", 4, "RAW_INGREDIENT"),
+    ("gelatinous_maze_slime_drop", "黏胶迷宫史莱姆液滴", 5, "RAW_INGREDIENT"),
+    ("trollber", "巨魔莓", 3, "RAW_INGREDIENT"),
+    ("huge_lily_pad", "巨型睡莲", 3, "RAW_INGREDIENT"),
+    ("huge_water_lily", "巨型荷花", 3, "RAW_INGREDIENT"),
+    ("maze_wafer", "迷宫薄饼", 4, "COOKED_FOOD"),
 ]
 
 REDSTONE = [
@@ -263,6 +314,35 @@ def grouped(mod, item, name, stall, category, order, price, product_type):
     }
 
 
+def logger_product(item, name, order):
+    return {
+        "productId": f"expansion_twilightforest_{item}",
+        "sourceMod": "twilightforest",
+        "itemId": f"twilightforest:{item}",
+        "displayName": name,
+        "stallType": "LOGGER",
+        "productType": "LOG",
+        "guiCategory": "TWILIGHT_LOGS",
+        "guiOrder": order,
+        "requiredAdvancement": None,
+        "initialStock": 64,
+        "minimumStock": 64,
+        "maximumStock": 640,
+        "allowPlayerBuy": True,
+        "allowPlayerSell": True,
+        "stopBuyingStock": 576,
+        "buyPriceTiers": [
+            {"minimumStock": 321, "maximumStock": 640, "price": 2},
+            {"minimumStock": 64, "maximumStock": 320, "price": 2},
+        ],
+        "sellPriceTiers": [
+            {"minimumStock": 321, "maximumStock": 512, "price": 1},
+            {"minimumStock": 0, "maximumStock": 320, "price": 1},
+        ],
+        "restock": {"policy": "BASIC", "interval": 6, "maximumInterval": 12, "amount": 64},
+    }
+
+
 products = []
 for index, (item, name, price) in enumerate(MINER):
     products.append(grouped("minecraft", item, name, "MINER", "MINERAL", 1000 + index * 10, price, "MINERAL"))
@@ -296,6 +376,25 @@ for index, (item, name, price) in enumerate(GANY):
     product["stopBuyingStock"] = 0
     product["sellPriceTiers"] = []
     products.append(product)
+for index, (item, name) in enumerate(TWILIGHT_LOGS):
+    products.append(logger_product(item, name, 1000 + index * 10))
+for index, (item, name, price) in enumerate(TWILIGHT_MINERAL):
+    products.append(grouped(
+        "twilightforest", item, name, "MINER", "TWILIGHT_MINERAL", 4000 + index * 10, price, "CAVE_MATERIAL"
+    ))
+for index, (item, name, price) in enumerate(TWILIGHT_BUILDING):
+    products.append(grouped(
+        "twilightforest", item, name, "QUARRY", "TWILIGHT_BUILDING", 20000 + index * 10, price, "BUILDING_MATERIAL"
+    ))
+for index, (item, name, price, product_type) in enumerate(TWILIGHT_FARM):
+    product = grouped(
+        "twilightforest", item, name, "PASTURE", "TWILIGHT_FARM", 3000 + index * 10, price, product_type
+    )
+    if product_type == "COOKED_FOOD":
+        product["allowPlayerSell"] = False
+        product["stopBuyingStock"] = 0
+        product["sellPriceTiers"] = []
+    products.append(product)
 for index, (item, name, high_stock_price, low_stock_price) in enumerate(ARMOR):
     products.append({
         "productId": f"expansion_minecraft_{item}", "sourceMod": "minecraft",
@@ -312,7 +411,7 @@ for index, (item, name, high_stock_price, low_stock_price) in enumerate(ARMOR):
         "restock": {"policy": "RARE_REFRESH", "interval": 180, "maximumInterval": 180, "amount": 1},
     })
 
-assert len(products) == 428, len(products)
+assert len(products) == 498, len(products)
 assert len({p["productId"] for p in products}) == len(products)
 assert len({p["itemId"] for p in products}) == len(products)
 base = json.loads(BASE_FILE.read_text(encoding="utf-8"))
@@ -334,6 +433,10 @@ root = {
         {"id": "DECOR_SPECIAL", "title": "特色建材", "order": 12, "requiredMod": None},
         {"id": "RAW_FOOD", "title": "农牧原料", "order": 15, "requiredMod": None},
         {"id": "GANY_KITCHEN", "title": "Gany 茶点", "order": 25, "requiredMod": "ganyssurface"},
+        {"id": "TWILIGHT_MINERAL", "title": "暮色矿物", "order": 30, "requiredMod": "twilightforest"},
+        {"id": "TWILIGHT_BUILDING", "title": "暮色建材", "order": 30, "requiredMod": "twilightforest"},
+        {"id": "TWILIGHT_LOGS", "title": "暮色木料", "order": 30, "requiredMod": "twilightforest"},
+        {"id": "TWILIGHT_FARM", "title": "暮色农牧", "order": 30, "requiredMod": "twilightforest"},
     ],
     "products": products,
 }

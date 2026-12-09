@@ -21,18 +21,19 @@ final class ProductDataPackTest {
 	);
 
 	@Test
-	void realExpansionMergesTo553ProductsWithoutChangingBase() throws Exception {
+	void realExpansionMergesTo623ProductsWithoutChangingBase() throws Exception {
 		ProductCatalog base = base();
 		ProductCatalog merged = merge(base, expansion().toString());
 		assertEquals(125, base.size());
-		assertEquals(553, merged.size());
+		assertEquals(623, merged.size());
 		assertTrue(merged.existingWorldStartEmpty());
 		assertTrue(merged.find("expansion_minecraft_charcoal").isPresent());
 		Map<StallType, Long> added = expansionProducts(merged).stream()
 			.collect(Collectors.groupingBy(ProductDefinition::stallType, Collectors.counting()));
-		assertEquals(74, added.get(StallType.MINER));
-		assertEquals(330, added.get(StallType.QUARRY));
-		assertEquals(20, added.get(StallType.PASTURE));
+		assertEquals(78, added.get(StallType.MINER));
+		assertEquals(354, added.get(StallType.QUARRY));
+		assertEquals(26, added.get(StallType.PASTURE));
+		assertEquals(36, added.get(StallType.LOGGER));
 		assertEquals(4, added.get(StallType.DIAMOND_CRAFTER));
 	}
 
@@ -72,6 +73,38 @@ final class ProductDataPackTest {
 		for (StallType stall : StallType.values()) {
 			assertTrue(merged.visibleCategories(merged.forStall(stall)).size()
 				<= dev.shlomo.survivalmarket.gui.GuiLayout.CATEGORY_SLOTS.size());
+		}
+	}
+
+	@Test
+	void twilightFamiliesUseRealItemsAndKeepProgressionRestrictions() throws Exception {
+		ProductCatalog merged = merge(base(), expansion().toString());
+		for (String item : java.util.List.of(
+			"time_log", "transformation_planks", "darkwood_sapling", "mangrove_stairs"
+		)) {
+			ProductDefinition product = merged.find("expansion_twilightforest_" + item).orElseThrow();
+			assertEquals(StallType.LOGGER, product.stallType());
+			assertEquals("TWILIGHT_LOGS", product.guiCategory());
+			assertEquals(64, product.tradeUnit());
+			assertEquals(64, product.initialStock());
+			assertEquals(640, product.maximumStock());
+			assertEquals(2, new dev.shlomo.survivalmarket.price.PriceService()
+				.buyPrice(product, 64).orElseThrow());
+		}
+		for (String item : java.util.List.of(
+			"liveroot_block", "underbrick", "aurora_block", "towerwood", "maze_wafer", "trollber"
+		)) {
+			assertTrue(merged.find("expansion_twilightforest_" + item).isPresent(), item);
+		}
+		ProductDefinition wafer = merged.find("expansion_twilightforest_maze_wafer").orElseThrow();
+		assertTrue(wafer.cookedOrMeal());
+		assertTrue(!wafer.allowPlayerSell());
+		assertTrue(merged.find("expansion_twilightforest_castle_brick").isEmpty());
+		for (String bossOnly : java.util.List.of("naga_scale", "steeleaf_ingot", "fiery_blood", "fiery_tears")) {
+			ProductDefinition product = merged.find("twilightforest_" + bossOnly + "_buyback_only").orElseThrow();
+			assertTrue(product.progressionMaterial());
+			assertTrue(!product.allowPlayerBuy());
+			assertTrue(product.allowPlayerSell());
 		}
 	}
 

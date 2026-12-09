@@ -15,6 +15,7 @@ public final class GuiLayout {
 	public static final int DETAIL_BUY_STACK = 30;
 	public static final int DETAIL_SELL_ONE = 32;
 	public static final int DETAIL_SELL_STACK = 34;
+	public static final int SEARCH = 48;
 	public static final int NEXT = 53;
 	public static final List<Integer> CATEGORY_SLOTS = List.of(0, 1, 2, 3, 4, 5, 6, 7, 8);
 	public static final List<Integer> BOARD_STALL_SLOTS = List.of(11, 13, 15, 29, 33);

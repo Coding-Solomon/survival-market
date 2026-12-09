@@ -4,6 +4,7 @@ import dev.shlomo.survivalmarket.MarketRuntime;
 import dev.shlomo.survivalmarket.SurvivalMarketMod;
 import dev.shlomo.survivalmarket.config.MarketGenerationConfig;
 import dev.shlomo.survivalmarket.exploration.ExplorationLootService;
+import dev.shlomo.survivalmarket.gui.MarketCommands;
 import dev.shlomo.survivalmarket.storage.MarketState;
 import dev.shlomo.survivalmarket.storage.MarketStateStore;
 import dev.shlomo.survivalmarket.worldgen.GenerationResult;
@@ -23,6 +24,7 @@ public final class ModEvents {
 	}
 
 	public static void initialize() {
+		MarketCommands.initialize();
 		ServerLifecycleEvents.SERVER_STARTED.register(ModEvents::onServerStarted);
 		ServerLifecycleEvents.END_DATA_PACK_RELOAD.register(ModEvents::onDataPackReloaded);
 		ServerTickEvents.END_SERVER_TICK.register(ModEvents::onServerTick);

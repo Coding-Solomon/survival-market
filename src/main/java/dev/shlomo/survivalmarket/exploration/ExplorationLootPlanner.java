@@ -10,6 +10,7 @@ public final class ExplorationLootPlanner {
 	private static final String OVERWORLD = "minecraft:overworld";
 	private static final String NETHER = "minecraft:the_nether";
 	private static final String END = "minecraft:the_end";
+	private static final String TWILIGHT_FOREST = "twilightforest:twilight_forest";
 
 	private ExplorationLootPlanner() {
 	}
@@ -55,6 +56,7 @@ public final class ExplorationLootPlanner {
 			case OVERWORLD -> new Rules(120, 1, 3);
 			case NETHER -> new Rules(200, 2, 4);
 			case END -> new Rules(320, 3, 6);
+			case TWILIGHT_FOREST -> new Rules(100, 1, 2);
 			default -> null;
 		};
 	}

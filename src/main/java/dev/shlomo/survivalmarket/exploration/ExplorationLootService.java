@@ -42,6 +42,8 @@ public final class ExplorationLootService {
 				return InteractionResult.PASS;
 			}
 
+			// Unpack first: original loot may otherwise randomly overwrite the coin slot.
+			container.unpackLootTable(player);
 			int emptySlot = plan.amount() > 0 ? findEmptySlot(container) : -1;
 			long issued = plan.amount() > 0 && emptySlot >= 0 ? plan.amount() : 0;
 			if (!state.completeGeneration(
@@ -58,7 +60,6 @@ public final class ExplorationLootService {
 					issued, dimension, tableId, position
 				);
 			}
-			container.unpackLootTable(player);
 		} catch (RuntimeException exception) {
 			SurvivalMarketMod.LOGGER.error(
 				"Exploration coin roll skipped safely at {} in {}", position, level.dimension().identifier(), exception

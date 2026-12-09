@@ -74,6 +74,30 @@
       "title": "Gany 茶点",
       "order": 25,
       "requiredMod": "ganyssurface"
+    },
+    {
+      "id": "TWILIGHT_MINERAL",
+      "title": "暮色矿物",
+      "order": 30,
+      "requiredMod": "twilightforest"
+    },
+    {
+      "id": "TWILIGHT_BUILDING",
+      "title": "暮色建材",
+      "order": 30,
+      "requiredMod": "twilightforest"
+    },
+    {
+      "id": "TWILIGHT_LOGS",
+      "title": "暮色木料",
+      "order": 30,
+      "requiredMod": "twilightforest"
+    },
+    {
+      "id": "TWILIGHT_FARM",
+      "title": "暮色农牧",
+      "order": 30,
+      "requiredMod": "twilightforest"
     }
   ],
   "products": [
@@ -19973,6 +19997,3285 @@
           "minimumStock": 1,
           "maximumStock": 32,
           "price": 3
+        }
+      ],
+      "sellPriceTiers": [],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_twilight_oak_planks",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:twilight_oak_planks",
+      "displayName": "暮色橡木木板",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1000,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_twilight_oak_sapling",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:twilight_oak_sapling",
+      "displayName": "暮色橡木树苗",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1010,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_twilight_oak_slab",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:twilight_oak_slab",
+      "displayName": "暮色橡木台阶",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1020,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_twilight_oak_stairs",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:twilight_oak_stairs",
+      "displayName": "暮色橡木楼梯",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1030,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_canopy_planks",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:canopy_planks",
+      "displayName": "苍穹木木板",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1040,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_canopy_sapling",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:canopy_sapling",
+      "displayName": "苍穹木树苗",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1050,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_canopy_slab",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:canopy_slab",
+      "displayName": "苍穹木台阶",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1060,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_canopy_stairs",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:canopy_stairs",
+      "displayName": "苍穹木楼梯",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1070,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_dark_planks",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:dark_planks",
+      "displayName": "黑木木板",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1080,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_darkwood_sapling",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:darkwood_sapling",
+      "displayName": "黑木树苗",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1090,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_dark_slab",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:dark_slab",
+      "displayName": "黑木台阶",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1100,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_dark_stairs",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:dark_stairs",
+      "displayName": "黑木楼梯",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1110,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_mangrove_planks",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:mangrove_planks",
+      "displayName": "暮色红树木板",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1120,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_mangrove_sapling",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:mangrove_sapling",
+      "displayName": "暮色红树树苗",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1130,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_mangrove_slab",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:mangrove_slab",
+      "displayName": "暮色红树台阶",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1140,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_mangrove_stairs",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:mangrove_stairs",
+      "displayName": "暮色红树楼梯",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1150,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_time_planks",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:time_planks",
+      "displayName": "时光木木板",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1160,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_time_sapling",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:time_sapling",
+      "displayName": "时光木树苗",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1170,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_time_slab",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:time_slab",
+      "displayName": "时光木台阶",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1180,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_time_stairs",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:time_stairs",
+      "displayName": "时光木楼梯",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1190,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_transformation_planks",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:transformation_planks",
+      "displayName": "变化木木板",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1200,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_transformation_sapling",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:transformation_sapling",
+      "displayName": "变化木树苗",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1210,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_transformation_slab",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:transformation_slab",
+      "displayName": "变化木台阶",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1220,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_transformation_stairs",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:transformation_stairs",
+      "displayName": "变化木楼梯",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1230,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_mining_planks",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:mining_planks",
+      "displayName": "矿石木木板",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1240,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_mining_sapling",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:mining_sapling",
+      "displayName": "矿石木树苗",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1250,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_mining_slab",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:mining_slab",
+      "displayName": "矿石木台阶",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1260,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_mining_stairs",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:mining_stairs",
+      "displayName": "矿石木楼梯",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1270,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_sorting_planks",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:sorting_planks",
+      "displayName": "分类木木板",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1280,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_sorting_sapling",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:sorting_sapling",
+      "displayName": "分类木树苗",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1290,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_sorting_slab",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:sorting_slab",
+      "displayName": "分类木台阶",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1300,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_sorting_stairs",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:sorting_stairs",
+      "displayName": "分类木楼梯",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1310,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_time_log",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:time_log",
+      "displayName": "时光原木",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1320,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_transformation_log",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:transformation_log",
+      "displayName": "变化原木",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1330,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_mining_log",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:mining_log",
+      "displayName": "矿石原木",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1340,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_sorting_log",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:sorting_log",
+      "displayName": "分类原木",
+      "stallType": "LOGGER",
+      "productType": "LOG",
+      "guiCategory": "TWILIGHT_LOGS",
+      "guiOrder": 1350,
+      "requiredAdvancement": null,
+      "initialStock": 64,
+      "minimumStock": 64,
+      "maximumStock": 640,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 576,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 640,
+          "price": 2
+        },
+        {
+          "minimumStock": 64,
+          "maximumStock": 320,
+          "price": 2
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 321,
+          "maximumStock": 512,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 320,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 6,
+        "maximumInterval": 12,
+        "amount": 64
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_liveroot_block",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:liveroot_block",
+      "displayName": "活根块",
+      "stallType": "MINER",
+      "productType": "CAVE_MATERIAL",
+      "guiCategory": "TWILIGHT_MINERAL",
+      "guiOrder": 4000,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 8
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 9
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 4
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "maximumInterval": 180,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_cracked_deadrock",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:cracked_deadrock",
+      "displayName": "裂纹死岩",
+      "stallType": "MINER",
+      "productType": "CAVE_MATERIAL",
+      "guiCategory": "TWILIGHT_MINERAL",
+      "guiOrder": 4010,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_trollsteinn",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:trollsteinn",
+      "displayName": "巨魔岩石",
+      "stallType": "MINER",
+      "productType": "CAVE_MATERIAL",
+      "guiCategory": "TWILIGHT_MINERAL",
+      "guiOrder": 4020,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_trollvidr",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:trollvidr",
+      "displayName": "巨魔藤蔓",
+      "stallType": "MINER",
+      "productType": "CAVE_MATERIAL",
+      "guiCategory": "TWILIGHT_MINERAL",
+      "guiOrder": 4030,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 2
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 1
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_underbrick",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:underbrick",
+      "displayName": "地下砖",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20000,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_underbrick_floor",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:underbrick_floor",
+      "displayName": "磨制地下砖",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20010,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_cracked_underbrick",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:cracked_underbrick",
+      "displayName": "裂纹地下砖",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20020,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_mossy_underbrick",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:mossy_underbrick",
+      "displayName": "生苔地下砖",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20030,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_mazestone",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:mazestone",
+      "displayName": "迷宫石",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20040,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_mazestone_brick",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:mazestone_brick",
+      "displayName": "迷宫石砖",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20050,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_cracked_mazestone",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:cracked_mazestone",
+      "displayName": "裂纹迷宫石砖",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20060,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_mossy_mazestone",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:mossy_mazestone",
+      "displayName": "生苔迷宫石砖",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20070,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_cut_mazestone",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:cut_mazestone",
+      "displayName": "雕纹迷宫石",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20080,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_decorative_mazestone",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:decorative_mazestone",
+      "displayName": "装饰迷宫石砖",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20090,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 5
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 6
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_mazestone_border",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:mazestone_border",
+      "displayName": "迷宫石沿",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20100,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 5
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 6
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_mazestone_mosaic",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:mazestone_mosaic",
+      "displayName": "迷宫镶石",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20110,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 5
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 6
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_aurora_block",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:aurora_block",
+      "displayName": "极光方块",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20120,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 7
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 8
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 3
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_aurora_pillar",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:aurora_pillar",
+      "displayName": "极光柱",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20130,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 7
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 8
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 3
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_aurora_slab",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:aurora_slab",
+      "displayName": "极光台阶",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20140,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 7
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 8
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 3
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_auroralized_glass",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:auroralized_glass",
+      "displayName": "极光化玻璃",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20150,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 8
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 9
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 4
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "maximumInterval": 180,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_towerwood",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:towerwood",
+      "displayName": "塔木木板",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20160,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_cracked_towerwood",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:cracked_towerwood",
+      "displayName": "破裂塔木木板",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20170,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_mossy_towerwood",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:mossy_towerwood",
+      "displayName": "生苔塔木木板",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20180,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_encased_towerwood",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:encased_towerwood",
+      "displayName": "封装塔木木板",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20190,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 5
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 6
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_giant_cobblestone",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:giant_cobblestone",
+      "displayName": "巨型圆石",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20200,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 7
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 3
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_giant_leaves",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:giant_leaves",
+      "displayName": "巨型树叶",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20210,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 5
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 6
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_giant_log",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:giant_log",
+      "displayName": "巨型原木",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20220,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 6
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 7
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 3
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_giant_obsidian",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:giant_obsidian",
+      "displayName": "巨型黑曜石",
+      "stallType": "QUARRY",
+      "productType": "BUILDING_MATERIAL",
+      "guiCategory": "TWILIGHT_BUILDING",
+      "guiOrder": 20230,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 10
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 11
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 5
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "restock": {
+        "policy": "RARE_REFRESH",
+        "interval": 180,
+        "maximumInterval": 180,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_maze_slime_ball",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:maze_slime_ball",
+      "displayName": "迷宫黏液球",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "TWILIGHT_FARM",
+      "guiOrder": 3000,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_gelatinous_maze_slime_drop",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:gelatinous_maze_slime_drop",
+      "displayName": "黏胶迷宫史莱姆液滴",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "TWILIGHT_FARM",
+      "guiOrder": 3010,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 5
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 6
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 2
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 3
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_trollber",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:trollber",
+      "displayName": "巨魔莓",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "TWILIGHT_FARM",
+      "guiOrder": 3020,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_huge_lily_pad",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:huge_lily_pad",
+      "displayName": "巨型睡莲",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "TWILIGHT_FARM",
+      "guiOrder": 3030,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_huge_water_lily",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:huge_water_lily",
+      "displayName": "巨型荷花",
+      "stallType": "PASTURE",
+      "productType": "RAW_INGREDIENT",
+      "guiCategory": "TWILIGHT_FARM",
+      "guiOrder": 3040,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": true,
+      "stopBuyingStock": 56,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 3
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 4
+        }
+      ],
+      "sellPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 55,
+          "price": 1
+        },
+        {
+          "minimumStock": 0,
+          "maximumStock": 32,
+          "price": 2
+        }
+      ],
+      "restock": {
+        "policy": "BASIC",
+        "interval": 60,
+        "maximumInterval": 60,
+        "amount": 32
+      }
+    },
+    {
+      "productId": "expansion_twilightforest_maze_wafer",
+      "sourceMod": "twilightforest",
+      "itemId": "twilightforest:maze_wafer",
+      "displayName": "迷宫薄饼",
+      "stallType": "PASTURE",
+      "productType": "COOKED_FOOD",
+      "guiCategory": "TWILIGHT_FARM",
+      "guiOrder": 3050,
+      "requiredAdvancement": null,
+      "initialStock": 32,
+      "minimumStock": 8,
+      "maximumStock": 64,
+      "allowPlayerBuy": true,
+      "allowPlayerSell": false,
+      "stopBuyingStock": 0,
+      "buyPriceTiers": [
+        {
+          "minimumStock": 33,
+          "maximumStock": 64,
+          "price": 4
+        },
+        {
+          "minimumStock": 1,
+          "maximumStock": 32,
+          "price": 5
         }
       ],
       "sellPriceTiers": [],
